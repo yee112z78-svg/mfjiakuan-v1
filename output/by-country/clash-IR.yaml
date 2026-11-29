@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - xiaohe
   type: vmess
-  server: Ir.wbzo.ir
+  server: 109.94.164.74
   port: 2080
   uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
   alterId: 0
