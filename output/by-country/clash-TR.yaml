@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: vless
-  server: 37.32.44.76
-  port: 443
-  uuid: deadfa24-decd-53ed-b188-17df774f2c56
+  type: ss
+  server: 107.181.155.27
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: asset.aparat.com
-  network: ws
-  ws-opts:
-    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
-    headers:
-      Host: vod.ufduiudud.site
 proxy-groups:
 - name: PROXIES
   type: select
