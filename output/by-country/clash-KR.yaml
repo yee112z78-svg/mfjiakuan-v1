@@ -5,22 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - xiaohe
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaohe
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+  type: vless
+  server: 140.245.78.119
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaohe
   type: vless
   server: 152.69.226.63
@@ -49,31 +59,17 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇰🇷 韩国 (South Korea) 06 - xiaohe
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
   type: vmess
   server: 129.154.61.196
   port: 800
@@ -83,7 +79,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - xiaohe
+- name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
   type: vmess
   server: 140.238.2.250
   port: 443
@@ -93,46 +89,172 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 08 - xiaohe
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 09 - xiaohe
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 10 - xiaohe
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 11 - xiaohe
-  type: vless
-  server: 43.164.191.170
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: krd.80782636.xyz
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 10 - xiaohe
+  type: vless
+  server: 162.159.130.234
+  port: 443
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /vl-0e0582c8
     headers:
-      Host: krd.80782636.xyz
+      Host: realistic-artist-settled-ladder.trycloudflare.com
+- name: 🇰🇷 韩国 (South Korea) 11 - xiaohe
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 12 - xiaohe
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 13 - xiaohe
+  type: vless
+  server: 162.159.135.234
+  port: 443
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /vl-0e0582c8
+    headers:
+      Host: realistic-artist-settled-ladder.trycloudflare.com
+- name: 🇰🇷 韩国 (South Korea) 14 - xiaohe
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 15 - xiaohe
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 16 - xiaohe
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 17 - xiaohe
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 18 - xiaohe
+  type: ss
+  server: 43.203.223.135
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 19 - xiaohe
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 20 - xiaohe
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 21 - xiaohe
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 22 - xiaohe
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -149,6 +271,17 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - xiaohe
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 12 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 13 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 14 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 15 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 16 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 17 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 18 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 19 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 20 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 21 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 22 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -165,5 +298,16 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - xiaohe
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 12 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 13 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 14 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 15 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 16 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 17 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 18 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 19 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 20 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 21 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 22 - xiaohe
 rules:
 - MATCH,PROXIES

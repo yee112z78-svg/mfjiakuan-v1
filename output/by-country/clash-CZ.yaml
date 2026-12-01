@@ -4,30 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇦 SA 01 - xiaohe
+- name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: platform128.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  server: leviko-nl0341.shopingggg.ir
+  port: 2083
+  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: speedtestmark.com
   network: ws
   ws-opts:
-    path: /platform128
+    path: /vless-ws
     headers:
-      Host: platform128.halalkhor.info
+      Host: leviko-nl0341.shopingggg.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇦 SA 01 - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇦 SA 01 - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
