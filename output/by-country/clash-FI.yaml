@@ -6,16 +6,18 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 13.141.36.22
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  server: 84.22.150.39
+  port: 7443
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-  servername: 6ff5f9t.fi7.h1clayd.click
-  client-fingerprint: firefox
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
 - name: 🇫🇮 FI 02 - xiaohe
   type: vless
   server: 45.144.234.157
