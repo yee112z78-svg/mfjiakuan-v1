@@ -6,30 +6,19 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - xiaohe
   type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 02 - xiaohe
+  type: ss
   server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 02 - xiaohe
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇨🇭 CH 03 - xiaohe
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 04 - xiaohe
   type: vless
   server: 208.69.78.217
   port: 2053
@@ -40,58 +29,80 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: safari
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 04 - xiaohe
+  type: vless
+  server: 185.18.250.252
+  port: 443
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  network: ws
+  ws-opts:
+    path: /nl-tw
+    headers:
+      Host: edu.ruangguru.com.r3xxe.eu.cc
 - name: 🇨🇭 CH 05 - xiaohe
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 06 - xiaohe
+  type: vless
+  server: 82.25.185.242
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇨🇭 CH 07 - xiaohe
   type: ss
   server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 06 - xiaohe
+- name: 🇨🇭 CH 08 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: ios
+- name: 🇨🇭 CH 09 - xiaohe
   type: ss
   server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 07 - xiaohe
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 08 - xiaohe
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 CH 09 - xiaohe
-  type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇭 CH 10 - xiaohe
   type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt1.h1clayd.click
-  client-fingerprint: firefox
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇨🇭 CH 11 - xiaohe
   type: vless
   server: 208.69.78.217
@@ -105,13 +116,27 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇨🇭 CH 12 - xiaohe
+  type: vless
+  server: 141.0.184.108
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇨🇭 CH 13 - xiaohe
   type: ss
-  server: 186.190.215.251
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 13 - xiaohe
+- name: 🇨🇭 CH 14 - xiaohe
   type: vless
   server: 208.69.78.217
   port: 2053
@@ -122,13 +147,104 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇨🇭 CH 14 - xiaohe
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 15 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 16 - xiaohe
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇭 CH 17 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇨🇭 CH 18 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: 🇨🇭 CH 19 - xiaohe
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 20 - xiaohe
   type: ss
-  server: 79.127.184.104
+  server: 186.190.215.251
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 21 - xiaohe
+  type: vless
+  server: db66aft.ch1.h1clayd.click
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 22 - xiaohe
+  type: vless
+  server: 85.192.31.96
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇨🇭 CH 23 - xiaohe
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -149,6 +265,15 @@ proxy-groups:
   - 🇨🇭 CH 12 - xiaohe
   - 🇨🇭 CH 13 - xiaohe
   - 🇨🇭 CH 14 - xiaohe
+  - 🇨🇭 CH 15 - xiaohe
+  - 🇨🇭 CH 16 - xiaohe
+  - 🇨🇭 CH 17 - xiaohe
+  - 🇨🇭 CH 18 - xiaohe
+  - 🇨🇭 CH 19 - xiaohe
+  - 🇨🇭 CH 20 - xiaohe
+  - 🇨🇭 CH 21 - xiaohe
+  - 🇨🇭 CH 22 - xiaohe
+  - 🇨🇭 CH 23 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -168,5 +293,14 @@ proxy-groups:
   - 🇨🇭 CH 12 - xiaohe
   - 🇨🇭 CH 13 - xiaohe
   - 🇨🇭 CH 14 - xiaohe
+  - 🇨🇭 CH 15 - xiaohe
+  - 🇨🇭 CH 16 - xiaohe
+  - 🇨🇭 CH 17 - xiaohe
+  - 🇨🇭 CH 18 - xiaohe
+  - 🇨🇭 CH 19 - xiaohe
+  - 🇨🇭 CH 20 - xiaohe
+  - 🇨🇭 CH 21 - xiaohe
+  - 🇨🇭 CH 22 - xiaohe
+  - 🇨🇭 CH 23 - xiaohe
 rules:
 - MATCH,PROXIES

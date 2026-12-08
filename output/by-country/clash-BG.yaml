@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇧🇬 BG 01 - xiaohe
+  type: vless
+  server: mirror.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mirror.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: mirror.plumstatic.com
+- name: 🇧🇬 BG 02 - xiaohe
+  type: vless
+  server: assets2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: assets2.plumstatic.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇧🇬 BG 01 - xiaohe
+  - 🇧🇬 BG 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇬 BG 01 - xiaohe
+  - 🇧🇬 BG 02 - xiaohe
+rules:
+- MATCH,PROXIES
