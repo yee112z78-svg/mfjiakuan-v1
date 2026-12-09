@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - xiaohe
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 02 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -48,16 +52,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇹 AT 06 - xiaohe
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -68,7 +68,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 08 - xiaohe
   type: vmess
   server: 154.47.19.225
@@ -80,6 +80,97 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇦🇹 AT 09 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 10 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 11 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 12 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 13 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 14 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 15 - xiaohe
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 16 - xiaohe
+  type: vless
+  server: 185.175.58.196
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5-4b5.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v5-4b5.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,6 +184,14 @@ proxy-groups:
   - 🇦🇹 AT 06 - xiaohe
   - 🇦🇹 AT 07 - xiaohe
   - 🇦🇹 AT 08 - xiaohe
+  - 🇦🇹 AT 09 - xiaohe
+  - 🇦🇹 AT 10 - xiaohe
+  - 🇦🇹 AT 11 - xiaohe
+  - 🇦🇹 AT 12 - xiaohe
+  - 🇦🇹 AT 13 - xiaohe
+  - 🇦🇹 AT 14 - xiaohe
+  - 🇦🇹 AT 15 - xiaohe
+  - 🇦🇹 AT 16 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,5 +205,13 @@ proxy-groups:
   - 🇦🇹 AT 06 - xiaohe
   - 🇦🇹 AT 07 - xiaohe
   - 🇦🇹 AT 08 - xiaohe
+  - 🇦🇹 AT 09 - xiaohe
+  - 🇦🇹 AT 10 - xiaohe
+  - 🇦🇹 AT 11 - xiaohe
+  - 🇦🇹 AT 12 - xiaohe
+  - 🇦🇹 AT 13 - xiaohe
+  - 🇦🇹 AT 14 - xiaohe
+  - 🇦🇹 AT 15 - xiaohe
+  - 🇦🇹 AT 16 - xiaohe
 rules:
 - MATCH,PROXIES
