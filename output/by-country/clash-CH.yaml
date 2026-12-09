@@ -5,13 +5,104 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 02 - xiaohe
+  type: ss
+  server: leviko-ch0902.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 03 - xiaohe
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇭 CH 04 - xiaohe
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 05 - xiaohe
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 06 - xiaohe
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 07 - xiaohe
   type: ss
   server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 02 - xiaohe
+- name: 🇨🇭 CH 08 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 09 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 10 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇨🇭 CH 11 - xiaohe
   type: vless
   server: 84.75.64.42
   port: 443
@@ -23,48 +114,89 @@ proxies:
     public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
   servername: db66aft.ch1.h1clayd.click
   client-fingerprint: firefox
-- name: 🇨🇭 CH 03 - xiaohe
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 CH 12 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
-- name: 🇨🇭 CH 04 - xiaohe
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 05 - xiaohe
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 06 - xiaohe
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 07 - xiaohe
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇨🇭 CH 13 - xiaohe
   type: ss
   server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 08 - xiaohe
+- name: 🇨🇭 CH 14 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 15 - xiaohe
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 16 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: 🇨🇭 CH 17 - xiaohe
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 18 - xiaohe
   type: ss
   server: 186.190.215.251
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 19 - xiaohe
+  type: ss
+  server: leviko-ch4663.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 20 - xiaohe
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +210,18 @@ proxy-groups:
   - 🇨🇭 CH 06 - xiaohe
   - 🇨🇭 CH 07 - xiaohe
   - 🇨🇭 CH 08 - xiaohe
+  - 🇨🇭 CH 09 - xiaohe
+  - 🇨🇭 CH 10 - xiaohe
+  - 🇨🇭 CH 11 - xiaohe
+  - 🇨🇭 CH 12 - xiaohe
+  - 🇨🇭 CH 13 - xiaohe
+  - 🇨🇭 CH 14 - xiaohe
+  - 🇨🇭 CH 15 - xiaohe
+  - 🇨🇭 CH 16 - xiaohe
+  - 🇨🇭 CH 17 - xiaohe
+  - 🇨🇭 CH 18 - xiaohe
+  - 🇨🇭 CH 19 - xiaohe
+  - 🇨🇭 CH 20 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,5 +235,17 @@ proxy-groups:
   - 🇨🇭 CH 06 - xiaohe
   - 🇨🇭 CH 07 - xiaohe
   - 🇨🇭 CH 08 - xiaohe
+  - 🇨🇭 CH 09 - xiaohe
+  - 🇨🇭 CH 10 - xiaohe
+  - 🇨🇭 CH 11 - xiaohe
+  - 🇨🇭 CH 12 - xiaohe
+  - 🇨🇭 CH 13 - xiaohe
+  - 🇨🇭 CH 14 - xiaohe
+  - 🇨🇭 CH 15 - xiaohe
+  - 🇨🇭 CH 16 - xiaohe
+  - 🇨🇭 CH 17 - xiaohe
+  - 🇨🇭 CH 18 - xiaohe
+  - 🇨🇭 CH 19 - xiaohe
+  - 🇨🇭 CH 20 - xiaohe
 rules:
 - MATCH,PROXIES
