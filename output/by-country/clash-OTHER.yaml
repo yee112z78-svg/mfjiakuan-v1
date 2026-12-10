@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.26.14.111
+  server: 172.64.150.13
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -34,21 +34,20 @@ proxies:
       Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 104.17.3.81
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.26.13.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: site.check-looks.space
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: site.check-looks.space
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 162.159.254.3
+  server: 104.16.10.56
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -61,19 +60,21 @@ proxies:
     headers:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - xiaohe
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  type: vmess
+  server: 104.27.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /lMnsZUN4/
     headers:
-      Host: site.check-looks.space
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select

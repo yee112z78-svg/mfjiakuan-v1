@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - xiaohe
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -33,6 +33,25 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - xiaohe
   type: vless
+  server: 84.75.64.244
+  port: 443
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 05 - xiaohe
+  type: ss
+  server: 16.192.160.83
+  port: 21652
+  cipher: 2022-blake3-aes-256-gcm
+  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  udp: true
+- name: 🇵🇱 PL 06 - xiaohe
+  type: vless
   server: 45.92.143.22
   port: 443
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -43,11 +62,20 @@ proxies:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇵🇱 PL 05 - xiaohe
+- name: 🇵🇱 PL 07 - xiaohe
   type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - xiaohe
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -62,6 +90,9 @@ proxy-groups:
   - 🇵🇱 PL 03 - xiaohe
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
+  - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
+  - 🇵🇱 PL 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +103,8 @@ proxy-groups:
   - 🇵🇱 PL 03 - xiaohe
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
+  - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
+  - 🇵🇱 PL 08 - xiaohe
 rules:
 - MATCH,PROXIES
