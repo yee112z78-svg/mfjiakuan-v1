@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - xiaohe
   type: vless
-  server: 150.95.109.109
+  server: leviko-vn7994.shopingggg.ir
   port: 2086
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   udp: true
