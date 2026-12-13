@@ -1,0 +1,82 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  type: vless
+  server: journal14.pocketfern.top
+  port: 443
+  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: journal14.pocketfern.top
+  network: ws
+  ws-opts:
+    path: /api/editions/j14-de
+    headers:
+      Host: journal14.pocketfern.top
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  type: vless
+  server: frame47.northcreek.top
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: frame47.northcreek.top
+  network: ws
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  type: vless
+  server: 168.113.137.79
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  type: vless
+  server: ridge79.nookandladle.xyz
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+rules:
+- MATCH,PROXIES
