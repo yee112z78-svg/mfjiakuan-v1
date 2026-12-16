@@ -17,19 +17,19 @@ proxies:
   servername: 82.40.51.17
 - name: 🇳🇴 NO 02 - xiaohe
   type: vmess
-  server: 82.40.51.15
-  port: 11371
+  server: 82.40.51.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.15
+  servername: 82.40.51.17
 - name: 🇳🇴 NO 03 - xiaohe
   type: vmess
-  server: 82.40.51.15
-  port: 11371
+  server: 82.40.51.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,6 +48,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.40.51.17
+- name: 🇳🇴 NO 05 - xiaohe
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +68,7 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaohe
   - 🇳🇴 NO 03 - xiaohe
   - 🇳🇴 NO 04 - xiaohe
+  - 🇳🇴 NO 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +78,6 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaohe
   - 🇳🇴 NO 03 - xiaohe
   - 🇳🇴 NO 04 - xiaohe
+  - 🇳🇴 NO 05 - xiaohe
 rules:
 - MATCH,PROXIES
