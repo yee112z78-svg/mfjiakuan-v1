@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 62.93.164.113
+  servername: ''
 - name: 🇳🇿 NZ 02 - xiaohe
   type: vmess
   server: 62.93.164.113
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 62.93.164.113
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
