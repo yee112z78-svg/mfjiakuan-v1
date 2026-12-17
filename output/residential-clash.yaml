@@ -25,18 +25,6 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
-  type: vless
-  server: 35.212.159.236
-  port: 59098
-  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-  servername: www.tesla.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -52,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

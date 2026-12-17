@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 02 - xiaohe
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -22,6 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 149.34.243.244
+- name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇪 IE 03 - xiaohe
   type: vmess
   server: 149.34.243.244

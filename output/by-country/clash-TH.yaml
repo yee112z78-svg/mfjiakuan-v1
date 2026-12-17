@@ -60,24 +60,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 06 - xiaohe
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 07 - xiaohe
   type: ss
   server: 158.173.247.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇭 TH 08 - xiaohe
+- name: 🇹🇭 TH 07 - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -90,6 +79,39 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 08 - xiaohe
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 09 - xiaohe
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 10 - xiaohe
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +125,8 @@ proxy-groups:
   - 🇹🇭 TH 06 - xiaohe
   - 🇹🇭 TH 07 - xiaohe
   - 🇹🇭 TH 08 - xiaohe
+  - 🇹🇭 TH 09 - xiaohe
+  - 🇹🇭 TH 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -116,5 +140,7 @@ proxy-groups:
   - 🇹🇭 TH 06 - xiaohe
   - 🇹🇭 TH 07 - xiaohe
   - 🇹🇭 TH 08 - xiaohe
+  - 🇹🇭 TH 09 - xiaohe
+  - 🇹🇭 TH 10 - xiaohe
 rules:
 - MATCH,PROXIES

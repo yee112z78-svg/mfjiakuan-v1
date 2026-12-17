@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - xiaohe
   type: vmess
-  server: 178.83.150.8
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - xiaohe
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -27,6 +27,24 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 03 - xiaohe
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇰 SK 04 - xiaohe
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 05 - xiaohe
   type: vmess
   server: 178.83.150.6
   port: 11371
@@ -45,6 +63,8 @@ proxy-groups:
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
   - 🇸🇰 SK 03 - xiaohe
+  - 🇸🇰 SK 04 - xiaohe
+  - 🇸🇰 SK 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +73,7 @@ proxy-groups:
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
   - 🇸🇰 SK 03 - xiaohe
+  - 🇸🇰 SK 04 - xiaohe
+  - 🇸🇰 SK 05 - xiaohe
 rules:
 - MATCH,PROXIES
