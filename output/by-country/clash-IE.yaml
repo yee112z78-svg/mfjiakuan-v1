@@ -6,28 +6,21 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
   type: vmess
-  server: 151.245.149.15
-  port: 11371
+  server: 149.34.243.244
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.15
+  servername: ''
 - name: 🇮🇪 IE 02 - xiaohe
   type: ss
   server: 151.245.149.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - xiaohe
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -36,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇮🇪 IE 01 - xiaohe
   - 🇮🇪 IE 02 - xiaohe
-  - 🇮🇪 IE 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇮🇪 IE 01 - xiaohe
   - 🇮🇪 IE 02 - xiaohe
-  - 🇮🇪 IE 03 - xiaohe
 rules:
 - MATCH,PROXIES
