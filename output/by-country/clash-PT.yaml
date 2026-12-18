@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇹 PT 02 - xiaohe
   type: ss
   server: 185.231.233.146
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇹 PT 04 - xiaohe
   type: vmess
   server: 185.222.203.6

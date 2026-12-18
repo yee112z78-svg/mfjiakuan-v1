@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaohe
-  type: ss
-  server: 5.253.176.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 02 - xiaohe
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -22,20 +15,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 03 - xiaohe
-  type: vless
-  server: ee22.tcpdoor.net
-  port: 443
-  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
+- name: 🇪🇪 EE 02 - xiaohe
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ee22.tcpdoor.net
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ee22.tcpdoor.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
-  - 🇪🇪 EE 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
-  - 🇪🇪 EE 03 - xiaohe
 rules:
 - MATCH,PROXIES
