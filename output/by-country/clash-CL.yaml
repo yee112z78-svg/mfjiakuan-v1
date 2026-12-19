@@ -5,6 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇱 CL 01 - xiaohe
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 207.210.103.6
+- name: 🇨🇱 CL 02 - xiaohe
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 207.210.103.6
+- name: 🇨🇱 CL 03 - xiaohe
   type: ss
   server: 207.210.103.18
   port: 19999
@@ -17,11 +39,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇱 CL 01 - xiaohe
+  - 🇨🇱 CL 02 - xiaohe
+  - 🇨🇱 CL 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇱 CL 01 - xiaohe
+  - 🇨🇱 CL 02 - xiaohe
+  - 🇨🇱 CL 03 - xiaohe
 rules:
 - MATCH,PROXIES
