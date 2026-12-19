@@ -17,7 +17,7 @@ proxies:
   servername: 87.82.206.8
 - name: 🇱🇻 LV 02 - xiaohe
   type: vmess
-  server: 87.82.206.17
+  server: 87.82.206.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,52 +25,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.82.206.8
 - name: 🇱🇻 LV 03 - xiaohe
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.82.206.8
 - name: 🇱🇻 LV 04 - xiaohe
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 05 - xiaohe
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 06 - xiaohe
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 07 - xiaohe
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -81,6 +48,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇱🇻 LV 05 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 06 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 07 - xiaohe
+  type: vmess
+  server: 87.82.206.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.8
 proxy-groups:
 - name: PROXIES
   type: select
