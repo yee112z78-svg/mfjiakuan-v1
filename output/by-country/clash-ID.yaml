@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 03 - xiaohe
   type: vmess
   server: 87.229.48.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 06 - xiaohe
   type: vmess
   server: 87.229.48.6
@@ -102,29 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 10 - xiaohe
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇮🇩 ID 11 - xiaohe
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,8 +117,6 @@ proxy-groups:
   - 🇮🇩 ID 07 - xiaohe
   - 🇮🇩 ID 08 - xiaohe
   - 🇮🇩 ID 09 - xiaohe
-  - 🇮🇩 ID 10 - xiaohe
-  - 🇮🇩 ID 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -155,7 +131,5 @@ proxy-groups:
   - 🇮🇩 ID 07 - xiaohe
   - 🇮🇩 ID 08 - xiaohe
   - 🇮🇩 ID 09 - xiaohe
-  - 🇮🇩 ID 10 - xiaohe
-  - 🇮🇩 ID 11 - xiaohe
 rules:
 - MATCH,PROXIES
