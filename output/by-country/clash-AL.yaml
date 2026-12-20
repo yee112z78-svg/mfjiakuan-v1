@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇱 AL 01 - xiaohe
   type: vless
-  server: 78.232.2.237
+  server: 78.232.4.117
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -15,7 +15,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 02 - xiaohe
   type: vless
-  server: 78.232.4.205
+  server: 5.78.24.42
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -23,6 +23,33 @@ proxies:
   skip-cert-verify: true
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 03 - xiaohe
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 04 - xiaohe
+  type: vless
+  server: 78.232.4.205
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 05 - xiaohe
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 06 - xiaohe
   type: vless
   server: 78.232.5.178
   port: 443
@@ -39,6 +66,9 @@ proxy-groups:
   - 🇦🇱 AL 01 - xiaohe
   - 🇦🇱 AL 02 - xiaohe
   - 🇦🇱 AL 03 - xiaohe
+  - 🇦🇱 AL 04 - xiaohe
+  - 🇦🇱 AL 05 - xiaohe
+  - 🇦🇱 AL 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +77,8 @@ proxy-groups:
   - 🇦🇱 AL 01 - xiaohe
   - 🇦🇱 AL 02 - xiaohe
   - 🇦🇱 AL 03 - xiaohe
+  - 🇦🇱 AL 04 - xiaohe
+  - 🇦🇱 AL 05 - xiaohe
+  - 🇦🇱 AL 06 - xiaohe
 rules:
 - MATCH,PROXIES

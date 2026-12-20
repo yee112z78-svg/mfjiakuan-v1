@@ -17,6 +17,28 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇯 TJ 02 - xiaohe
   type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇯 TJ 03 - xiaohe
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.241.190.17
+- name: 🇹🇯 TJ 04 - xiaohe
+  type: vmess
   server: 186.241.190.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +48,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇯 TJ 03 - xiaohe
+- name: 🇹🇯 TJ 05 - xiaohe
   type: vmess
   server: 186.241.190.6
   port: 11371
@@ -45,6 +67,8 @@ proxy-groups:
   - 🇹🇯 TJ 01 - xiaohe
   - 🇹🇯 TJ 02 - xiaohe
   - 🇹🇯 TJ 03 - xiaohe
+  - 🇹🇯 TJ 04 - xiaohe
+  - 🇹🇯 TJ 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +77,7 @@ proxy-groups:
   - 🇹🇯 TJ 01 - xiaohe
   - 🇹🇯 TJ 02 - xiaohe
   - 🇹🇯 TJ 03 - xiaohe
+  - 🇹🇯 TJ 04 - xiaohe
+  - 🇹🇯 TJ 05 - xiaohe
 rules:
 - MATCH,PROXIES

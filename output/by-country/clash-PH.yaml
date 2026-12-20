@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - xiaohe
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 02 - xiaohe
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 04 - xiaohe
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,19 +50,19 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 05 - xiaohe
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 06 - xiaohe
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,17 +72,28 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 07 - xiaohe
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 08 - xiaohe
   type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 09 - xiaohe
+  type: vmess
   server: 217.119.143.10
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -92,43 +103,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇵🇭 PH 09 - xiaohe
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 10 - xiaohe
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 11 - xiaohe
   type: vmess
   server: 217.119.143.10
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 12 - xiaohe
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -151,8 +129,6 @@ proxy-groups:
   - 🇵🇭 PH 08 - xiaohe
   - 🇵🇭 PH 09 - xiaohe
   - 🇵🇭 PH 10 - xiaohe
-  - 🇵🇭 PH 11 - xiaohe
-  - 🇵🇭 PH 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -168,7 +144,5 @@ proxy-groups:
   - 🇵🇭 PH 08 - xiaohe
   - 🇵🇭 PH 09 - xiaohe
   - 🇵🇭 PH 10 - xiaohe
-  - 🇵🇭 PH 11 - xiaohe
-  - 🇵🇭 PH 12 - xiaohe
 rules:
 - MATCH,PROXIES
