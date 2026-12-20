@@ -17,17 +17,6 @@ proxies:
   servername: None
 - name: 🇳🇿 NZ 02 - xiaohe
   type: vmess
-  server: 151.241.36.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇿 NZ 03 - xiaohe
-  type: vmess
   server: 151.241.36.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.241.36.15
-- name: 🇳🇿 NZ 04 - xiaohe
+- name: 🇳🇿 NZ 03 - xiaohe
   type: ss
   server: 151.241.36.9
   port: 19999
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇳🇿 NZ 01 - xiaohe
   - 🇳🇿 NZ 02 - xiaohe
   - 🇳🇿 NZ 03 - xiaohe
-  - 🇳🇿 NZ 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇳🇿 NZ 01 - xiaohe
   - 🇳🇿 NZ 02 - xiaohe
   - 🇳🇿 NZ 03 - xiaohe
-  - 🇳🇿 NZ 04 - xiaohe
 rules:
 - MATCH,PROXIES

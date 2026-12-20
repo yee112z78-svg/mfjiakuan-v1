@@ -4,28 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇪 PE 01 - xiaohe
-  type: vmess
-  server: 82.47.13.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇮🇷 IR 01 - xiaohe
+  type: vless
+  server: 194.60.230.149
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: uk.safebridge.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇪 PE 01 - xiaohe
+  - 🇮🇷 IR 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇪 PE 01 - xiaohe
+  - 🇮🇷 IR 01 - xiaohe
 rules:
 - MATCH,PROXIES
