@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - xiaohe"
+        "🇦🇱 AL 01 - xiaohe",
+        "🇦🇱 AL 02 - xiaohe",
+        "🇦🇱 AL 03 - xiaohe",
+        "🇦🇱 AL 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - xiaohe"
+        "🇦🇱 AL 01 - xiaohe",
+        "🇦🇱 AL 02 - xiaohe",
+        "🇦🇱 AL 03 - xiaohe",
+        "🇦🇱 AL 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
