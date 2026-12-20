@@ -17,6 +17,17 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 02 - xiaohe
   type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇱🇺 LU 03 - xiaohe
+  type: vmess
   server: 158.173.198.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,13 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇺 LU 03 - xiaohe
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇱🇺 LU 04 - xiaohe
   type: vmess
   server: 158.173.198.17
@@ -44,6 +48,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 05 - xiaohe
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 06 - xiaohe
+  type: vmess
+  server: 158.173.198.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.198.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +75,8 @@ proxy-groups:
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
   - 🇱🇺 LU 04 - xiaohe
+  - 🇱🇺 LU 05 - xiaohe
+  - 🇱🇺 LU 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +86,7 @@ proxy-groups:
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
   - 🇱🇺 LU 04 - xiaohe
+  - 🇱🇺 LU 05 - xiaohe
+  - 🇱🇺 LU 06 - xiaohe
 rules:
 - MATCH,PROXIES
