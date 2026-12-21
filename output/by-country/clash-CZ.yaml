@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: None
 - name: 🇨🇿 CZ 02 - xiaohe
   type: ss
   server: 152.233.16.130
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 91.146.124.8
 proxy-groups:
 - name: PROXIES
   type: select

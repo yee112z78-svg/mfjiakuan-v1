@@ -44,6 +44,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇪🇬 EG 05 - xiaohe
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +60,7 @@ proxy-groups:
   - 🇪🇬 EG 02 - xiaohe
   - 🇪🇬 EG 03 - xiaohe
   - 🇪🇬 EG 04 - xiaohe
+  - 🇪🇬 EG 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +70,6 @@ proxy-groups:
   - 🇪🇬 EG 02 - xiaohe
   - 🇪🇬 EG 03 - xiaohe
   - 🇪🇬 EG 04 - xiaohe
+  - 🇪🇬 EG 05 - xiaohe
 rules:
 - MATCH,PROXIES
