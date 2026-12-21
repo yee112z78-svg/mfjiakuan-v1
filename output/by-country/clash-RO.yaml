@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - xiaohe
+  type: ss
+  server: 149.102.239.195
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 02 - xiaohe
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -15,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 02 - xiaohe
+- name: 🇷🇴 RO 03 - xiaohe
   type: vmess
   server: 172.111.130.6
   port: 11371
@@ -33,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇷🇴 RO 01 - xiaohe
   - 🇷🇴 RO 02 - xiaohe
+  - 🇷🇴 RO 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇷🇴 RO 01 - xiaohe
   - 🇷🇴 RO 02 - xiaohe
+  - 🇷🇴 RO 03 - xiaohe
 rules:
 - MATCH,PROXIES

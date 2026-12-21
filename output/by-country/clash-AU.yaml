@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,15 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -33,6 +26,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.18.8
 - name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
   type: vmess
   server: 158.173.18.208
@@ -43,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   type: vmess
   server: 158.173.18.208
@@ -54,10 +58,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -75,6 +79,35 @@ proxies:
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 08 - xiaohe
   type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 09 - xiaohe
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 10 - xiaohe
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.18.8
+- name: 🇦🇺 澳大利亚 (Australia) 11 - xiaohe
+  type: vmess
   server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -83,7 +116,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 12 - xiaohe
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 13 - xiaohe
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -97,6 +144,11 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 08 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 09 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 10 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 11 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 12 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 13 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +162,10 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 07 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 08 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 09 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 10 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 11 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 12 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 13 - xiaohe
 rules:
 - MATCH,PROXIES

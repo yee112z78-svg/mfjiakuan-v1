@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 31.77.118.6
 - name: 🇩🇰 DK 02 - xiaohe
   type: vmess
   server: 149.88.109.2
