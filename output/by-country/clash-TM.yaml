@@ -5,9 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - xiaohe
+  type: ss
+  server: 212.60.154.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇲 TM 02 - xiaohe
   type: vmess
-  server: 212.60.154.6
-  port: 11371
+  server: 212.60.154.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇲 TM 02 - xiaohe
+- name: 🇹🇲 TM 03 - xiaohe
   type: vmess
   server: 212.60.154.15
   port: 11371
@@ -25,8 +32,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 03 - xiaohe
+  servername: 212.60.154.15
+- name: 🇹🇲 TM 04 - xiaohe
   type: vmess
   server: 212.60.154.17
   port: 1270
@@ -37,17 +44,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇹🇲 TM 04 - xiaohe
-  type: ss
-  server: 212.60.154.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇲 TM 05 - xiaohe
   type: vmess
-  server: 212.60.154.8
-  port: 1270
+  server: 212.60.154.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇲 TM 06 - xiaohe
+  type: vmess
+  server: 212.60.154.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -65,6 +76,7 @@ proxy-groups:
   - 🇹🇲 TM 03 - xiaohe
   - 🇹🇲 TM 04 - xiaohe
   - 🇹🇲 TM 05 - xiaohe
+  - 🇹🇲 TM 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +87,6 @@ proxy-groups:
   - 🇹🇲 TM 03 - xiaohe
   - 🇹🇲 TM 04 - xiaohe
   - 🇹🇲 TM 05 - xiaohe
+  - 🇹🇲 TM 06 - xiaohe
 rules:
 - MATCH,PROXIES
