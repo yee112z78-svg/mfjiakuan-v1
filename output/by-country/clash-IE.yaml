@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 02 - xiaohe
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -22,6 +15,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 149.34.243.244
+- name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 03 - xiaohe
+  type: vless
+  server: 99.80.253.204
+  port: 443
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws59-8a46.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+    headers:
+      Host: 99.80.253.204
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +43,7 @@ proxy-groups:
   - AUTO
   - 🇮🇪 IE 01 - xiaohe
   - 🇮🇪 IE 02 - xiaohe
+  - 🇮🇪 IE 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +51,6 @@ proxy-groups:
   proxies:
   - 🇮🇪 IE 01 - xiaohe
   - 🇮🇪 IE 02 - xiaohe
+  - 🇮🇪 IE 03 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇹🇯 TJ 02 - xiaohe
   type: vmess
   server: 186.241.190.8
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇹🇯 TJ 03 - xiaohe
   type: vmess
   server: 186.241.190.6

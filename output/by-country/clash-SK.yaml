@@ -17,17 +17,6 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - xiaohe
   type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 03 - xiaohe
-  type: vmess
   server: 178.83.150.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,10 +26,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 04 - xiaohe
+- name: 🇸🇰 SK 03 - xiaohe
   type: vmess
   server: 178.83.150.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 04 - xiaohe
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 06 - xiaohe
   type: vmess
-  server: 178.83.150.8
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 07 - xiaohe
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
