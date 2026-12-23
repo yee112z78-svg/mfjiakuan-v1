@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe",
+        "🇹🇯 TJ 02 - xiaohe",
+        "🇹🇯 TJ 03 - xiaohe",
+        "🇹🇯 TJ 04 - xiaohe",
+        "🇹🇯 TJ 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - xiaohe"
+        "🇹🇯 TJ 01 - xiaohe",
+        "🇹🇯 TJ 02 - xiaohe",
+        "🇹🇯 TJ 03 - xiaohe",
+        "🇹🇯 TJ 04 - xiaohe",
+        "🇹🇯 TJ 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },

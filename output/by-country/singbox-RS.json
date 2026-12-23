@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - xiaohe"
+        "🇷🇸 RS 01 - xiaohe",
+        "🇷🇸 RS 02 - xiaohe",
+        "🇷🇸 RS 03 - xiaohe",
+        "🇷🇸 RS 04 - xiaohe",
+        "🇷🇸 RS 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - xiaohe"
+        "🇷🇸 RS 01 - xiaohe",
+        "🇷🇸 RS 02 - xiaohe",
+        "🇷🇸 RS 03 - xiaohe",
+        "🇷🇸 RS 04 - xiaohe",
+        "🇷🇸 RS 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
