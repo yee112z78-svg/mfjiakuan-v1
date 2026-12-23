@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - xiaohe
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 02 - xiaohe
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 03 - xiaohe
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -32,11 +14,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 04 - xiaohe
+  servername: ''
+- name: 🇳🇵 NP 02 - xiaohe
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 03 - xiaohe
   type: vmess
   server: 147.136.86.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 04 - xiaohe
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -53,8 +53,8 @@ proxies:
   udp: true
 - name: 🇳🇵 NP 06 - xiaohe
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -64,8 +64,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 07 - xiaohe
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -74,6 +74,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 08 - xiaohe
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 09 - xiaohe
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -84,10 +91,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 09 - xiaohe
+- name: 🇳🇵 NP 10 - xiaohe
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 11 - xiaohe
   type: vmess
   server: 147.136.86.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 12 - xiaohe
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 13 - xiaohe
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -109,6 +149,10 @@ proxy-groups:
   - 🇳🇵 NP 07 - xiaohe
   - 🇳🇵 NP 08 - xiaohe
   - 🇳🇵 NP 09 - xiaohe
+  - 🇳🇵 NP 10 - xiaohe
+  - 🇳🇵 NP 11 - xiaohe
+  - 🇳🇵 NP 12 - xiaohe
+  - 🇳🇵 NP 13 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,5 +167,9 @@ proxy-groups:
   - 🇳🇵 NP 07 - xiaohe
   - 🇳🇵 NP 08 - xiaohe
   - 🇳🇵 NP 09 - xiaohe
+  - 🇳🇵 NP 10 - xiaohe
+  - 🇳🇵 NP 11 - xiaohe
+  - 🇳🇵 NP 12 - xiaohe
+  - 🇳🇵 NP 13 - xiaohe
 rules:
 - MATCH,PROXIES

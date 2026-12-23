@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.22.99.15
 - name: 🇧🇬 BG 02 - xiaohe
   type: vmess
   server: 82.22.99.15
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.22.99.15
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
