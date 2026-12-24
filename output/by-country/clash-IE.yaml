@@ -5,43 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
-  type: vless
-  server: 99.80.253.204
-  port: 443
-  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws59-8a46.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-    headers:
-      Host: 99.80.253.204
-- name: 🇮🇪 IE 02 - xiaohe
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - xiaohe
-  type: vless
-  server: 99.80.253.204
-  port: 443
-  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws59-8a46.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-    headers:
-      Host: 99.80.253.204
-- name: 🇮🇪 IE 04 - xiaohe
   type: vmess
-  server: 151.245.149.8
+  server: 151.245.149.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -49,7 +14,61 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.8
+  servername: 151.245.149.17
+- name: 🇮🇪 IE 02 - xiaohe
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇪 IE 03 - xiaohe
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.15
+- name: 🇮🇪 IE 04 - xiaohe
+  type: vless
+  server: 99.80.253.204
+  port: 443
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws59-8a46.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+    headers:
+      Host: 99.80.253.204
+- name: 🇮🇪 IE 05 - xiaohe
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 06 - xiaohe
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,6 +78,8 @@ proxy-groups:
   - 🇮🇪 IE 02 - xiaohe
   - 🇮🇪 IE 03 - xiaohe
   - 🇮🇪 IE 04 - xiaohe
+  - 🇮🇪 IE 05 - xiaohe
+  - 🇮🇪 IE 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -68,5 +89,7 @@ proxy-groups:
   - 🇮🇪 IE 02 - xiaohe
   - 🇮🇪 IE 03 - xiaohe
   - 🇮🇪 IE 04 - xiaohe
+  - 🇮🇪 IE 05 - xiaohe
+  - 🇮🇪 IE 06 - xiaohe
 rules:
 - MATCH,PROXIES

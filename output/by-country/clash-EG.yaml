@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaohe
   type: vmess
-  server: leviko-eg9074.shopingggg.ir
-  port: 1270
+  server: 87.83.235.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,19 +17,19 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 02 - xiaohe
   type: vmess
-  server: 87.83.235.8
-  port: 1270
+  server: 87.83.235.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇪🇬 EG 03 - xiaohe
   type: vmess
-  server: 87.83.235.15
-  port: 11371
+  server: 87.83.235.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,6 +46,28 @@ proxies:
   udp: true
 - name: 🇪🇬 EG 05 - xiaohe
   type: vmess
+  server: leviko-eg9074.shopingggg.ir
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 06 - xiaohe
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 07 - xiaohe
+  type: vmess
   server: 87.83.235.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,7 +77,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.83.235.17
-- name: 🇪🇬 EG 06 - xiaohe
+- name: 🇪🇬 EG 08 - xiaohe
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -77,6 +99,8 @@ proxy-groups:
   - 🇪🇬 EG 04 - xiaohe
   - 🇪🇬 EG 05 - xiaohe
   - 🇪🇬 EG 06 - xiaohe
+  - 🇪🇬 EG 07 - xiaohe
+  - 🇪🇬 EG 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +112,7 @@ proxy-groups:
   - 🇪🇬 EG 04 - xiaohe
   - 🇪🇬 EG 05 - xiaohe
   - 🇪🇬 EG 06 - xiaohe
+  - 🇪🇬 EG 07 - xiaohe
+  - 🇪🇬 EG 08 - xiaohe
 rules:
 - MATCH,PROXIES
