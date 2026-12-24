@@ -23,17 +23,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇱 CL 03 - xiaohe
-  type: vmess
-  server: 207.210.103.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 207.210.103.6
-- name: 🇨🇱 CL 04 - xiaohe
   type: ss
   server: 207.210.103.9
   port: 19999
@@ -48,7 +37,6 @@ proxy-groups:
   - 🇨🇱 CL 01 - xiaohe
   - 🇨🇱 CL 02 - xiaohe
   - 🇨🇱 CL 03 - xiaohe
-  - 🇨🇱 CL 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,6 +45,5 @@ proxy-groups:
   - 🇨🇱 CL 01 - xiaohe
   - 🇨🇱 CL 02 - xiaohe
   - 🇨🇱 CL 03 - xiaohe
-  - 🇨🇱 CL 04 - xiaohe
 rules:
 - MATCH,PROXIES
