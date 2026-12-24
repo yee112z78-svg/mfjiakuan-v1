@@ -6,46 +6,6 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xiaohe
   type: vmess
-  server: 45.159.13.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 02 - xiaohe
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 03 - xiaohe
-  type: vmess
-  server: 151.247.88.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 04 - xiaohe
-  type: vmess
-  server: 151.247.88.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 05 - xiaohe
-  type: vmess
   server: 151.247.88.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,10 +15,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 06 - xiaohe
+- name: 🇸🇪 SE 02 - xiaohe
+  type: ss
+  server: 46.246.98.155
+  port: 44013
+  cipher: chacha20-ietf-poly1305
+  password: C18xZzLLidINcA02DYVMgH
+  udp: true
+- name: 🇸🇪 SE 03 - xiaohe
   type: vmess
-  server: 151.247.88.6
-  port: 11371
+  server: 151.247.88.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -66,7 +33,143 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇸🇪 SE 04 - xiaohe
+  type: vless
+  server: 153.56.231.178
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: random
+- name: 🇸🇪 SE 05 - xiaohe
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.15
+- name: 🇸🇪 SE 06 - xiaohe
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 07 - xiaohe
+  type: vmess
+  server: 151.247.88.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 08 - xiaohe
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 09 - xiaohe
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 10 - xiaohe
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 11 - xiaohe
+  type: vless
+  server: 13.63.18.7
+  port: 443
+  uuid: 59e7dd31-ef37-4f8c-a7cc-9467d83bbb11
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws11-9f19.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=fis8zcra0fnu0urb8glrwyc3iy497t988kmwb88priskyc78jdoenk6vym2duk1e
+    headers:
+      Host: 13.63.18.7
+- name: 🇸🇪 SE 12 - xiaohe
+  type: vmess
+  server: 151.247.88.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.51
+- name: 🇸🇪 SE 13 - xiaohe
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 14 - xiaohe
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 15 - xiaohe
+  type: vmess
+  server: 151.247.88.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.24
+- name: 🇸🇪 SE 16 - xiaohe
+  type: ss
+  server: 138.199.55.226
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 17 - xiaohe
   type: vmess
   server: 151.247.88.8
   port: 1270
@@ -77,9 +180,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 08 - xiaohe
+- name: 🇸🇪 SE 18 - xiaohe
   type: vmess
-  server: 151.247.88.69
+  server: 151.247.88.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,40 +190,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.69
-- name: 🇸🇪 SE 09 - xiaohe
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 10 - xiaohe
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - xiaohe
+  servername: 151.247.88.42
+- name: 🇸🇪 SE 19 - xiaohe
   type: vless
-  server: aws20-a6b4.ir-learn.com
+  server: 13.61.204.146
   port: 443
-  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws20-a6b4.ir-learn.com
+  servername: aws92-a1f3.ir-learn.com
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
     headers:
-      Host: aws20-a6b4.ir-learn.com
-- name: 🇸🇪 SE 12 - xiaohe
+      Host: 13.61.204.146
+- name: 🇸🇪 SE 20 - xiaohe
   type: vless
   server: 13.63.224.148
   port: 443
@@ -134,135 +219,37 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: 13.63.224.148
-- name: 🇸🇪 SE 13 - xiaohe
-  type: vmess
-  server: 151.247.88.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 21 - xiaohe
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 22 - xiaohe
+  type: vless
+  server: 13.63.224.148
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 14 - xiaohe
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: 13.63.224.148
+- name: 🇸🇪 SE 23 - xiaohe
   type: ss
   server: 151.247.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 15 - xiaohe
-  type: vmess
-  server: 151.247.88.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.42
-- name: 🇸🇪 SE 16 - xiaohe
-  type: vmess
-  server: 151.247.88.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.15
-- name: 🇸🇪 SE 17 - xiaohe
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
-- name: 🇸🇪 SE 18 - xiaohe
-  type: vmess
-  server: 151.247.88.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.51
-- name: 🇸🇪 SE 19 - xiaohe
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 20 - xiaohe
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 21 - xiaohe
-  type: vmess
-  server: 151.247.88.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.78
-- name: 🇸🇪 SE 22 - xiaohe
-  type: vless
-  server: 56.228.123.231
-  port: 443
-  uuid: ad3db5b6-8a0d-40f1-a5de-ccabc4673fec
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws56-010d.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c
-    headers:
-      Host: aws56-010d.ir-learn.com
-- name: 🇸🇪 SE 23 - xiaohe
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇸🇪 SE 24 - xiaohe
   type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 25 - xiaohe
-  type: vmess
-  server: 62.93.166.174
+  server: 151.247.88.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -270,8 +257,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 62.93.166.174
+  servername: None
+- name: 🇸🇪 SE 25 - xiaohe
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇸🇪 SE 26 - xiaohe
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 27 - xiaohe
   type: vmess
   server: 151.247.88.8
   port: 1270
@@ -282,27 +287,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.8
-- name: 🇸🇪 SE 27 - xiaohe
+- name: 🇸🇪 SE 28 - xiaohe
   type: ss
-  server: 151.247.88.9
+  server: 45.159.13.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 28 - xiaohe
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 29 - xiaohe
   type: vmess
-  server: 138.199.55.230
+  server: 151.247.88.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.69
+- name: 🇸🇪 SE 30 - xiaohe
+  type: vmess
+  server: 62.93.166.174
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -310,8 +315,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 30 - xiaohe
+  servername: 62.93.166.174
+- name: 🇸🇪 SE 31 - xiaohe
   type: vmess
   server: 151.247.88.6
   port: 11371
@@ -322,47 +327,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 31 - xiaohe
-  type: vmess
-  server: 151.247.88.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.24
 - name: 🇸🇪 SE 32 - xiaohe
-  type: vmess
-  server: 151.247.88.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.33
-- name: 🇸🇪 SE 33 - xiaohe
-  type: vmess
-  server: 151.247.88.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 34 - xiaohe
-  type: ss
-  server: 138.199.55.226
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 35 - xiaohe
   type: vmess
   server: 151.247.88.60
   port: 11371
@@ -373,13 +338,100 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.60
-- name: 🇸🇪 SE 36 - xiaohe
-  type: ss
-  server: 46.246.98.155
-  port: 44013
-  cipher: chacha20-ietf-poly1305
-  password: C18xZzLLidINcA02DYVMgH
+- name: 🇸🇪 SE 33 - xiaohe
+  type: vmess
+  server: 45.159.13.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 34 - xiaohe
+  type: vmess
+  server: 151.247.88.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 35 - xiaohe
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 36 - xiaohe
+  type: vless
+  server: aws20-a6b4.ir-learn.com
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: aws20-a6b4.ir-learn.com
+- name: 🇸🇪 SE 37 - xiaohe
+  type: vmess
+  server: 151.247.88.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.78
+- name: 🇸🇪 SE 38 - xiaohe
+  type: vless
+  server: 16.192.27.65
+  port: 443
+  uuid: 83c0cc10-b3d8-4480-9800-4de3cdffa8fa
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws29-7363.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=a9sfbeve1qauyw5o24ckz57l5yfy7g37fgtyhmr416m7jpuk7154e8759o01elo4
+    headers:
+      Host: 16.192.27.65
+- name: 🇸🇪 SE 39 - xiaohe
+  type: vmess
+  server: 151.247.88.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.33
+- name: 🇸🇪 SE 40 - xiaohe
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -421,6 +473,10 @@ proxy-groups:
   - 🇸🇪 SE 34 - xiaohe
   - 🇸🇪 SE 35 - xiaohe
   - 🇸🇪 SE 36 - xiaohe
+  - 🇸🇪 SE 37 - xiaohe
+  - 🇸🇪 SE 38 - xiaohe
+  - 🇸🇪 SE 39 - xiaohe
+  - 🇸🇪 SE 40 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -462,5 +518,9 @@ proxy-groups:
   - 🇸🇪 SE 34 - xiaohe
   - 🇸🇪 SE 35 - xiaohe
   - 🇸🇪 SE 36 - xiaohe
+  - 🇸🇪 SE 37 - xiaohe
+  - 🇸🇪 SE 38 - xiaohe
+  - 🇸🇪 SE 39 - xiaohe
+  - 🇸🇪 SE 40 - xiaohe
 rules:
 - MATCH,PROXIES
