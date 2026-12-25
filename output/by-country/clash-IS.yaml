@@ -5,27 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇸 IS 01 - xiaohe
-  type: ss
-  server: 45.133.192.254
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 02 - xiaohe
-  type: ss
-  server: 158.173.199.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 03 - xiaohe
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 04 - xiaohe
   type: vmess
   server: 158.173.199.8
   port: 1270
@@ -36,6 +15,60 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇮🇸 IS 02 - xiaohe
+  type: vmess
+  server: 158.173.199.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.199.6
+- name: 🇮🇸 IS 03 - xiaohe
+  type: ss
+  server: 158.173.199.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 04 - xiaohe
+  type: ss
+  server: 45.133.192.254
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 05 - xiaohe
+  type: ss
+  server: 158.173.199.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 06 - xiaohe
+  type: vmess
+  server: 158.173.199.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇸 IS 07 - xiaohe
+  type: vmess
+  server: 158.173.199.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +78,9 @@ proxy-groups:
   - 🇮🇸 IS 02 - xiaohe
   - 🇮🇸 IS 03 - xiaohe
   - 🇮🇸 IS 04 - xiaohe
+  - 🇮🇸 IS 05 - xiaohe
+  - 🇮🇸 IS 06 - xiaohe
+  - 🇮🇸 IS 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +90,8 @@ proxy-groups:
   - 🇮🇸 IS 02 - xiaohe
   - 🇮🇸 IS 03 - xiaohe
   - 🇮🇸 IS 04 - xiaohe
+  - 🇮🇸 IS 05 - xiaohe
+  - 🇮🇸 IS 06 - xiaohe
+  - 🇮🇸 IS 07 - xiaohe
 rules:
 - MATCH,PROXIES
