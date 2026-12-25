@@ -17,6 +17,17 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - xiaohe
   type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 03 - xiaohe
+  type: vmess
   server: 178.83.150.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,6 +44,7 @@ proxy-groups:
   - AUTO
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
+  - 🇸🇰 SK 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +52,6 @@ proxy-groups:
   proxies:
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
+  - 🇸🇰 SK 03 - xiaohe
 rules:
 - MATCH,PROXIES
