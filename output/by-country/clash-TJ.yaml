@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇯 TJ 02 - xiaohe
   type: vmess
   server: 186.241.190.15
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

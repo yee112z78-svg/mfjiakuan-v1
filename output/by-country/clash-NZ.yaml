@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇿 NZ 01 - xiaohe
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿 NZ 02 - xiaohe
   type: vmess
   server: 151.241.36.15
   port: 11371
@@ -15,20 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.241.36.15
-- name: 🇳🇿 NZ 02 - xiaohe
-  type: ss
-  server: 151.241.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇿 NZ 03 - xiaohe
-  type: ss
-  server: 151.241.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇳🇿 NZ 01 - xiaohe
   - 🇳🇿 NZ 02 - xiaohe
-  - 🇳🇿 NZ 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇳🇿 NZ 01 - xiaohe
   - 🇳🇿 NZ 02 - xiaohe
-  - 🇳🇿 NZ 03 - xiaohe
 rules:
 - MATCH,PROXIES
