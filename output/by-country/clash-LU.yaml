@@ -5,19 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - xiaohe
-  type: vmess
-  server: 158.173.198.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇺 LU 02 - xiaohe
   type: vless
-  server: 188.164.248.18
+  server: 104.17.205.68
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -29,6 +18,17 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 02 - xiaohe
+  type: vmess
+  server: 158.173.198.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 03 - xiaohe
   type: ss
   server: 158.173.198.9
@@ -38,15 +38,15 @@ proxies:
   udp: true
 - name: 🇱🇺 LU 04 - xiaohe
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 158.173.198.6
 proxy-groups:
 - name: PROXIES
   type: select
