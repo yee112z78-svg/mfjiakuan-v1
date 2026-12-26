@@ -5,6 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - xiaohe
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 02 - xiaohe
+  type: vmess
+  server: 185.222.203.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.222.203.8
+- name: 🇵🇹 PT 03 - xiaohe
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.222.203.17
+- name: 🇵🇹 PT 04 - xiaohe
   type: ss
   server: 185.231.233.146
   port: 19999
@@ -17,11 +50,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇵🇹 PT 01 - xiaohe
+  - 🇵🇹 PT 02 - xiaohe
+  - 🇵🇹 PT 03 - xiaohe
+  - 🇵🇹 PT 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇵🇹 PT 01 - xiaohe
+  - 🇵🇹 PT 02 - xiaohe
+  - 🇵🇹 PT 03 - xiaohe
+  - 🇵🇹 PT 04 - xiaohe
 rules:
 - MATCH,PROXIES
