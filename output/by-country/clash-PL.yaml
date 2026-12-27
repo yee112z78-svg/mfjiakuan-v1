@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 02 - xiaohe
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.95.224.8
-- name: 🇵🇱 PL 02 - xiaohe
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇵🇱 PL 03 - xiaohe
   type: ss
   server: 178.95.224.9
@@ -30,12 +30,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇱 PL 04 - xiaohe
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 109.66.98.170
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
 - name: 🇵🇱 PL 05 - xiaohe
   type: vmess
   server: 178.95.224.6
