@@ -4,26 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+- name: 🇸🇮 SI 01 - xiaohe
   type: vless
-  server: 2.27.243.120
+  server: 157.90.163.56
   port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
+  servername: nam.node-37.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: nam.node-37.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇸🇮 SI 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇸🇮 SI 01 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -19,13 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇻🇳 VN 03 - xiaohe
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,7 +26,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,6 +33,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 rules:
 - MATCH,PROXIES

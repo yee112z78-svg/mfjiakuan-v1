@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - xiaohe
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
 - name: 🇭🇷 HR 02 - xiaohe
   type: vmess
   server: 82.47.142.17
@@ -23,6 +27,13 @@ proxies:
   skip-cert-verify: true
   servername: 82.47.142.17
 - name: 🇭🇷 HR 03 - xiaohe
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 04 - xiaohe
   type: vmess
   server: 82.47.142.6
   port: 11371
@@ -33,17 +44,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.47.142.6
-- name: 🇭🇷 HR 04 - xiaohe
-  type: vmess
-  server: 82.47.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.47.142.8
 proxy-groups:
 - name: PROXIES
   type: select

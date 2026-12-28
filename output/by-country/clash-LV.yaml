@@ -26,13 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.8
-- name: 🇱🇻 LV 03 - xiaohe
-  type: ss
-  server: 188.130.154.46
-  port: 7341
-  cipher: chacha20-ietf-poly1305
-  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇱🇻 LV 01 - xiaohe
   - 🇱🇻 LV 02 - xiaohe
-  - 🇱🇻 LV 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇱🇻 LV 01 - xiaohe
   - 🇱🇻 LV 02 - xiaohe
-  - 🇱🇻 LV 03 - xiaohe
 rules:
 - MATCH,PROXIES
