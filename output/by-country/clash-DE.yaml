@@ -5,15 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - xiaohe
-  type: ss
-  server: 57.129.76.233
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: g-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: g-output-1.kryvento.ir
 - name: 🇩🇪 德国 (Germany) 02 - xiaohe
   type: vmess
-  server: 64.204.147.87
+  server: 82.153.62.142
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,83 +23,79 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.87
+  servername: 82.153.62.142
 - name: 🇩🇪 德国 (Germany) 03 - xiaohe
-  type: ss
-  server: 82.153.62.145
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 217.216.243.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇩🇪 德国 (Germany) 04 - xiaohe
-  type: vmess
-  server: 64.204.147.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.98
-- name: 🇩🇪 德国 (Germany) 05 - xiaohe
-  type: vmess
-  server: 64.204.147.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.233
-- name: 🇩🇪 德国 (Germany) 06 - xiaohe
   type: vless
-  server: 188.114.98.5
+  server: voucherportal.cleanfoodshop.org
   port: 443
-  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
+  servername: voucherportal.cleanfoodshop.org
   network: ws
   ws-opts:
-    path: /9ea36182644d0f1f?ed=2560
+    path: /media/ws/
     headers:
-      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-- name: 🇩🇪 德国 (Germany) 07 - xiaohe
+      Host: voucherportal.cleanfoodshop.org
+- name: 🇩🇪 德国 (Germany) 05 - xiaohe
   type: ss
-  server: 64.204.147.81
+  server: 151.242.31.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇩🇪 德国 (Germany) 06 - xiaohe
+  type: vmess
+  server: 95.177.109.37
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 07 - xiaohe
+  type: vmess
+  server: 151.242.31.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.114
 - name: 🇩🇪 德国 (Germany) 08 - xiaohe
-  type: vless
-  server: ov-germany1.09vpn.com
-  port: 80
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  type: ss
+  server: 95.177.109.35
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-germany1.09vpn.com
 - name: 🇩🇪 德国 (Germany) 09 - xiaohe
-  type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  server: 151.242.31.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
+  servername: 151.242.31.6
 - name: 🇩🇪 德国 (Germany) 10 - xiaohe
   type: vless
   server: 3.69.57.134
@@ -113,117 +111,18 @@ proxies:
     headers:
       Host: 3.69.57.134
 - name: 🇩🇪 德国 (Germany) 11 - xiaohe
-  type: vmess
-  server: 79.127.141.119
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 82.24.154.22
+  port: 443
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+  servername: f3b21at.de23.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 12 - xiaohe
-  type: vless
-  server: 172.66.157.141
-  port: 2083
-  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-  network: ws
-  ws-opts:
-    path: /c216a10ece89acba
-    headers:
-      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-- name: 🇩🇪 德国 (Germany) 13 - xiaohe
-  type: vless
-  server: 3.69.57.134
-  port: 443
-  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws100-e525.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
-    headers:
-      Host: 3.69.57.134
-- name: 🇩🇪 德国 (Germany) 14 - xiaohe
-  type: vmess
-  server: 82.153.62.142
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.142
-- name: 🇩🇪 德国 (Germany) 15 - xiaohe
-  type: vless
-  server: voucherportal.cleanfoodshop.org
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: voucherportal.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: voucherportal.cleanfoodshop.org
-- name: 🇩🇪 德国 (Germany) 16 - xiaohe
-  type: vmess
-  server: 64.204.147.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.51
-- name: 🇩🇪 德国 (Germany) 17 - xiaohe
-  type: vmess
-  server: 82.153.62.171
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.171
-- name: 🇩🇪 德国 (Germany) 18 - xiaohe
-  type: vmess
-  server: 64.204.147.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 19 - xiaohe
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 20 - xiaohe
   type: vless
   server: 57.129.41.216
   port: 80
@@ -236,20 +135,20 @@ proxies:
     path: /vless/
     headers:
       Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 21 - xiaohe
+- name: 🇩🇪 德国 (Germany) 13 - xiaohe
   type: vmess
-  server: 64.204.147.134
-  port: 1270
+  server: 151.242.31.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.134
-- name: 🇩🇪 德国 (Germany) 22 - xiaohe
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 14 - xiaohe
   type: vmess
-  server: 217.216.243.8
+  server: 151.242.31.152
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -258,16 +157,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 23 - xiaohe
+- name: 🇩🇪 德国 (Germany) 15 - xiaohe
   type: ss
-  server: 35.180.134.33
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  server: 64.204.147.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 24 - xiaohe
+- name: 🇩🇪 德国 (Germany) 16 - xiaohe
   type: vmess
-  server: 217.216.243.6
+  server: 64.204.147.240
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -275,52 +174,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.216.243.6
-- name: 🇩🇪 德国 (Germany) 25 - xiaohe
-  type: vmess
-  server: 95.177.109.36
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 26 - xiaohe
-  type: vmess
-  server: 151.242.31.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 17 - xiaohe
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.134
-- name: 🇩🇪 德国 (Germany) 27 - xiaohe
-  type: vmess
-  server: 151.242.31.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 18 - xiaohe
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.114
-- name: 🇩🇪 德国 (Germany) 28 - xiaohe
-  type: vmess
-  server: 82.153.62.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 19 - xiaohe
+  type: ss
+  server: 82.153.62.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 29 - xiaohe
+- name: 🇩🇪 德国 (Germany) 20 - xiaohe
+  type: ss
+  server: 64.204.147.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 21 - xiaohe
   type: vless
   server: 188.114.99.137
   port: 2083
@@ -334,137 +217,9 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 30 - xiaohe
+- name: 🇩🇪 德国 (Germany) 22 - xiaohe
   type: vmess
-  server: 64.204.147.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.80
-- name: 🇩🇪 德国 (Germany) 31 - xiaohe
-  type: ss
-  server: 156.67.120.205
-  port: 51628
-  cipher: chacha20-ietf-poly1305
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  udp: true
-- name: 🇩🇪 德国 (Germany) 32 - xiaohe
-  type: vless
-  server: 179.254.166.6
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: voucherportal.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: 179.254.166.6
-- name: 🇩🇪 德国 (Germany) 33 - xiaohe
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: eac64826-e281-49c2-88bf-cd0078675b09
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.cexewob845.workers.dev
-  network: ws
-  ws-opts:
-    path: /Nu2VsE5wrioADb0C
-    headers:
-      Host: worker3.cexewob845.workers.dev
-- name: 🇩🇪 德国 (Germany) 34 - xiaohe
-  type: ss
-  server: 151.242.31.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 35 - xiaohe
-  type: vless
-  server: 104.26.13.31
-  port: 8443
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: 🇩🇪 德国 (Germany) 36 - xiaohe
-  type: ss
-  server: 79.127.141.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 37 - xiaohe
-  type: vmess
-  server: 151.242.31.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.125
-- name: 🇩🇪 德国 (Germany) 38 - xiaohe
-  type: ss
-  server: 185.199.71.118
-  port: 555
-  cipher: 2022-blake3-aes-256-gcm
-  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 39 - xiaohe
-  type: vmess
-  server: 64.204.147.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.134
-- name: 🇩🇪 德国 (Germany) 40 - xiaohe
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 41 - xiaohe
-  type: vmess
-  server: 82.153.62.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.8
-- name: 🇩🇪 德国 (Germany) 42 - xiaohe
-  type: vmess
-  server: 82.153.62.35
+  server: 82.153.62.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -473,69 +228,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 43 - xiaohe
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 44 - xiaohe
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇩🇪 德国 (Germany) 45 - xiaohe
+- name: 🇩🇪 德国 (Germany) 23 - xiaohe
   type: vmess
-  server: 64.204.147.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 46 - xiaohe
-  type: ss
-  server: 152.233.20.235
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 47 - xiaohe
-  type: vless
-  server: 5.75.195.83
-  port: 56879
-  uuid: f8847ac2-e586-400f-841b-00081ea4592e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-- name: 🇩🇪 德国 (Germany) 48 - xiaohe
-  type: vmess
-  server: 64.204.147.240
+  server: 151.242.31.150
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -543,10 +238,45 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 49 - xiaohe
+  servername: 151.242.31.150
+- name: 🇩🇪 德国 (Germany) 24 - xiaohe
+  type: ss
+  server: 8.211.53.194
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 25 - xiaohe
+  type: ss
+  server: 185.199.71.118
+  port: 555
+  cipher: 2022-blake3-aes-256-gcm
+  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 26 - xiaohe
+  type: vless
+  server: 63.180.94.47
+  port: 443
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws28-0cb6.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+    headers:
+      Host: 63.180.94.47
+- name: 🇩🇪 德国 (Germany) 27 - xiaohe
+  type: ss
+  server: 8.211.32.247
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 28 - xiaohe
   type: vmess
-  server: 64.204.147.215
+  server: 82.153.62.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -554,44 +284,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.215
-- name: 🇩🇪 德国 (Germany) 50 - xiaohe
+  servername: 82.153.62.26
+- name: 🇩🇪 德国 (Germany) 29 - xiaohe
+  type: vmess
+  server: 79.127.141.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 30 - xiaohe
   type: ss
-  server: 64.204.147.180
+  server: 217.216.243.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 51 - xiaohe
-  type: vmess
-  server: 82.153.62.171
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.171
-- name: 🇩🇪 德国 (Germany) 52 - xiaohe
+- name: 🇩🇪 德国 (Germany) 31 - xiaohe
   type: ss
-  server: 64.204.147.180
+  server: 151.242.31.198
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 53 - xiaohe
-  type: vmess
-  server: 64.204.147.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 54 - xiaohe
+- name: 🇩🇪 德国 (Germany) 32 - xiaohe
   type: vless
   server: 188.114.99.137
   port: 2083
@@ -605,16 +324,41 @@ proxies:
     path: /?TELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG?ed=2560
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 55 - xiaohe
-  type: ss
-  server: 82.153.62.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 56 - xiaohe
+- name: 🇩🇪 德国 (Germany) 33 - xiaohe
   type: vmess
-  server: 64.204.147.233
+  server: 185.176.204.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.176.204.6
+- name: 🇩🇪 德国 (Germany) 34 - xiaohe
+  type: vless
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: voucherportal.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 179.254.166.6
+- name: 🇩🇪 德国 (Germany) 35 - xiaohe
+  type: ss
+  server: 47.254.167.157
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 36 - xiaohe
+  type: vmess
+  server: 95.177.109.36
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -622,8 +366,80 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.233
-- name: 🇩🇪 德国 (Germany) 57 - xiaohe
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 37 - xiaohe
+  type: ss
+  server: 82.153.62.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 38 - xiaohe
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 39 - xiaohe
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.171
+- name: 🇩🇪 德国 (Germany) 40 - xiaohe
+  type: ss
+  server: 18.199.87.148
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 41 - xiaohe
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 42 - xiaohe
+  type: ss
+  server: 158.173.140.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 43 - xiaohe
+  type: vless
+  server: b555a3t.de17.dunmore.icu
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
+  servername: b555a3t.de17.dunmore.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 44 - xiaohe
   type: vmess
   server: 82.153.62.71
   port: 1270
@@ -634,16 +450,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 58 - xiaohe
-  type: ss
-  server: 151.242.31.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 59 - xiaohe
+- name: 🇩🇪 德国 (Germany) 45 - xiaohe
   type: vmess
-  server: 64.204.147.98
+  server: 82.153.62.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -651,24 +460,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.98
-- name: 🇩🇪 德国 (Germany) 60 - xiaohe
-  type: ss
-  server: 43.114.187.182
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 61 - xiaohe
-  type: ss
-  server: 193.108.118.102
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 62 - xiaohe
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 46 - xiaohe
   type: vless
-  server: 188.114.99.137
+  server: 188.114.97.6
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -680,7 +475,39 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 63 - xiaohe
+- name: 🇩🇪 德国 (Germany) 47 - xiaohe
+  type: vmess
+  server: 79.127.141.119
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 48 - xiaohe
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 49 - xiaohe
+  type: ss
+  server: 152.233.20.235
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 50 - xiaohe
   type: vmess
   server: 82.153.62.169
   port: 11371
@@ -691,82 +518,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.153.62.169
-- name: 🇩🇪 德国 (Germany) 64 - xiaohe
-  type: vmess
-  server: 185.176.204.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 65 - xiaohe
-  type: vmess
-  server: 64.204.147.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 66 - xiaohe
-  type: vmess
-  server: 64.204.147.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.80
-- name: 🇩🇪 德国 (Germany) 67 - xiaohe
-  type: vless
-  server: 66.81.247.6
-  port: 2087
-  uuid: 51162c7a-c289-4a6a-abdb-6629f9b515cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
-- name: 🇩🇪 德国 (Germany) 68 - xiaohe
-  type: vless
-  server: 63.180.94.47
-  port: 443
-  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws28-0cb6.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-    headers:
-      Host: 63.180.94.47
-- name: 🇩🇪 德国 (Germany) 69 - xiaohe
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 70 - xiaohe
+- name: 🇩🇪 德国 (Germany) 51 - xiaohe
   type: vless
   server: 188.114.97.6
   port: 2083
@@ -780,14 +532,50 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 71 - xiaohe
+- name: 🇩🇪 德国 (Germany) 52 - xiaohe
   type: ss
-  server: 82.153.62.9
+  server: 95.177.109.37
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 72 - xiaohe
+- name: 🇩🇪 德国 (Germany) 53 - xiaohe
+  type: ss
+  server: 193.108.118.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 54 - xiaohe
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 55 - xiaohe
+  type: vmess
+  server: 217.216.243.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.216.243.6
+- name: 🇩🇪 德国 (Germany) 56 - xiaohe
+  type: ss
+  server: 79.127.141.106
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 57 - xiaohe
   type: vmess
   server: 64.204.147.42
   port: 11371
@@ -798,23 +586,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 64.204.147.42
-- name: 🇩🇪 德国 (Germany) 73 - xiaohe
-  type: vless
-  server: 104.16.230.132
-  port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🇩🇪 德国 (Germany) 74 - xiaohe
+- name: 🇩🇪 德国 (Germany) 58 - xiaohe
   type: vmess
-  server: 151.242.31.177
+  server: 82.153.62.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -822,86 +596,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.177
-- name: 🇩🇪 德国 (Germany) 75 - xiaohe
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
-- name: 🇩🇪 德国 (Germany) 76 - xiaohe
-  type: ss
-  server: 82.153.62.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 77 - xiaohe
-  type: vless
-  server: 172.66.44.124
-  port: 8443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: 🇩🇪 德国 (Germany) 78 - xiaohe
-  type: vless
-  server: 83.243.86.189
-  port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-  servername: www.tradingview.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 79 - xiaohe
-  type: vmess
-  server: 151.242.31.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.6
-- name: 🇩🇪 德国 (Germany) 80 - xiaohe
-  type: vless
-  server: 104.16.219.230
-  port: 8443
-  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.harijo3330.workers.dev
-  network: ws
-  ws-opts:
-    path: /HGCmKaXbRNqpZqMv
-    headers:
-      Host: worker3.harijo3330.workers.dev
-- name: 🇩🇪 德国 (Germany) 81 - xiaohe
-  type: vless
-  server: 104.26.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 82 - xiaohe
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 59 - xiaohe
   type: vless
   server: 3.69.57.134
   port: 443
@@ -915,34 +611,9 @@ proxies:
     path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
     headers:
       Host: 3.69.57.134
-- name: 🇩🇪 德国 (Germany) 83 - xiaohe
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 84 - xiaohe
+- name: 🇩🇪 德国 (Germany) 60 - xiaohe
   type: vmess
-  server: 151.242.31.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.150
-- name: 🇩🇪 德国 (Germany) 85 - xiaohe
-  type: vmess
-  server: 151.242.31.152
+  server: 64.204.147.215
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -950,96 +621,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 86 - xiaohe
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 87 - xiaohe
-  type: ss
-  server: 151.242.31.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 88 - xiaohe
-  type: vmess
-  server: 151.242.31.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.188
-- name: 🇩🇪 德国 (Germany) 89 - xiaohe
-  type: vmess
-  server: 151.242.31.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 90 - xiaohe
-  type: vmess
-  server: 95.177.109.37
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 91 - xiaohe
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 92 - xiaohe
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 93 - xiaohe
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.kawad96201.workers.dev
-  network: ws
-  ws-opts:
-    path: /Nu2VsE5wrioADb0C
-    headers:
-      Host: worker3.kawad96201.workers.dev
-- name: 🇩🇪 德国 (Germany) 94 - xiaohe
+  servername: 64.204.147.215
+- name: 🇩🇪 德国 (Germany) 61 - xiaohe
   type: vless
   server: 63.180.94.47
   port: 443
@@ -1053,9 +636,9 @@ proxies:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
     headers:
       Host: 63.180.94.47
-- name: 🇩🇪 德国 (Germany) 95 - xiaohe
+- name: 🇩🇪 德国 (Germany) 62 - xiaohe
   type: vmess
-  server: 82.153.62.26
+  server: 64.204.147.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1063,24 +646,35 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.153.62.26
-- name: 🇩🇪 德国 (Germany) 96 - xiaohe
-  type: vless
-  server: 172.66.47.45
-  port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 63 - xiaohe
+  type: vmess
+  server: 151.242.31.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: EZAcCESS-pROjECt-F62c30.PAGES.dEv
+  servername: 151.242.31.188
+- name: 🇩🇪 德国 (Germany) 64 - xiaohe
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
-      Host: ezaccess-project-f62c30.pages.dev
-- name: 🇩🇪 德国 (Germany) 97 - xiaohe
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 65 - xiaohe
   type: vmess
-  server: 151.242.31.177
+  server: 64.204.147.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1088,111 +682,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.177
-- name: 🇩🇪 德国 (Germany) 98 - xiaohe
-  type: vmess
-  server: 178.208.186.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 99 - xiaohe
-  type: vmess
-  server: 82.153.62.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 100 - xiaohe
+  servername: 64.204.147.87
+- name: 🇩🇪 德国 (Germany) 66 - xiaohe
   type: ss
-  server: 95.177.109.35
+  server: 151.242.31.126
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 101 - xiaohe
-  type: vmess
-  server: 82.153.62.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 67 - xiaohe
+  type: ss
+  server: 47.87.178.171
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 102 - xiaohe
-  type: vmess
-  server: 79.127.141.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 103 - xiaohe
+- name: 🇩🇪 德国 (Germany) 68 - xiaohe
   type: vless
-  server: static1.berluno.ir
-  port: 1155
-  uuid: a8fe3137-9c6a-494d-b26f-30bbfbd6ebe3
+  server: 3.69.57.134
+  port: 443
+  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-  servername: tgju.org
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 104 - xiaohe
-  type: vmess
-  server: 151.242.31.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.125
-- name: 🇩🇪 德国 (Germany) 105 - xiaohe
-  type: vmess
-  server: 151.242.31.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 106 - xiaohe
-  type: ss
-  server: 158.173.140.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 107 - xiaohe
-  type: vmess
-  server: 185.176.204.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.176.204.6
-- name: 🇩🇪 德国 (Germany) 108 - xiaohe
+  servername: aws100-e525.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
+    headers:
+      Host: 3.69.57.134
+- name: 🇩🇪 德国 (Germany) 69 - xiaohe
   type: vless
   server: 188.114.97.6
   port: 2083
@@ -1203,19 +722,28 @@ proxies:
   servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 109 - xiaohe
+- name: 🇩🇪 德国 (Germany) 70 - xiaohe
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 71 - xiaohe
   type: ss
-  server: 217.216.243.9
+  server: 82.153.62.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 110 - xiaohe
+- name: 🇩🇪 德国 (Germany) 72 - xiaohe
   type: vmess
-  server: 82.153.62.171
+  server: 151.242.31.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1223,46 +751,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.153.62.171
-- name: 🇩🇪 德国 (Germany) 111 - xiaohe
-  type: vless
-  server: b555a3t.de17.dunmore.icu
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-  servername: b555a3t.de17.dunmore.icu
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 112 - xiaohe
+  servername: 151.242.31.134
+- name: 🇩🇪 德国 (Germany) 73 - xiaohe
   type: ss
-  server: 95.177.109.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 113 - xiaohe
-  type: ss
-  server: 82.153.62.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 114 - xiaohe
-  type: vless
-  server: 82.24.154.22
+  server: 8.209.119.127
   port: 443
-  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  tls: true
+- name: 🇩🇪 德国 (Germany) 74 - xiaohe
+  type: vless
+  server: ov-germany1.09vpn.com
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  udp: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
-  servername: f3b21at.de23.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 115 - xiaohe
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 75 - xiaohe
   type: vless
   server: 91.107.188.129
   port: 2083
@@ -1276,6 +786,215 @@ proxies:
     path: /
     headers:
       Host: 91.107.188.129
+- name: 🇩🇪 德国 (Germany) 76 - xiaohe
+  type: vmess
+  server: 82.153.62.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 77 - xiaohe
+  type: vless
+  server: 104.26.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇩🇪 德国 (Germany) 78 - xiaohe
+  type: vmess
+  server: 151.242.31.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.35
+- name: 🇩🇪 德国 (Germany) 79 - xiaohe
+  type: vmess
+  server: 64.204.147.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.62
+- name: 🇩🇪 德国 (Germany) 80 - xiaohe
+  type: ss
+  server: 82.153.62.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 81 - xiaohe
+  type: vmess
+  server: 178.208.186.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 82 - xiaohe
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.171
+- name: 🇩🇪 德国 (Germany) 83 - xiaohe
+  type: vmess
+  server: 82.153.62.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.8
+- name: 🇩🇪 德国 (Germany) 84 - xiaohe
+  type: vmess
+  server: 178.105.180.142
+  port: 4443
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 85 - xiaohe
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 86 - xiaohe
+  type: vmess
+  server: 151.242.31.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 87 - xiaohe
+  type: vmess
+  server: 64.204.147.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.62
+- name: 🇩🇪 德国 (Germany) 88 - xiaohe
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.171
+- name: 🇩🇪 德国 (Germany) 89 - xiaohe
+  type: ss
+  server: 43.114.187.182
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 90 - xiaohe
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 91 - xiaohe
+  type: vmess
+  server: 64.204.147.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.51
+- name: 🇩🇪 德国 (Germany) 92 - xiaohe
+  type: vmess
+  server: 151.242.31.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.35
+- name: 🇩🇪 德国 (Germany) 93 - xiaohe
+  type: ss
+  server: 57.129.76.233
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 94 - xiaohe
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: 🇩🇪 德国 (Germany) 95 - xiaohe
+  type: vmess
+  server: 185.176.204.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1376,26 +1095,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 93 - xiaohe
   - 🇩🇪 德国 (Germany) 94 - xiaohe
   - 🇩🇪 德国 (Germany) 95 - xiaohe
-  - 🇩🇪 德国 (Germany) 96 - xiaohe
-  - 🇩🇪 德国 (Germany) 97 - xiaohe
-  - 🇩🇪 德国 (Germany) 98 - xiaohe
-  - 🇩🇪 德国 (Germany) 99 - xiaohe
-  - 🇩🇪 德国 (Germany) 100 - xiaohe
-  - 🇩🇪 德国 (Germany) 101 - xiaohe
-  - 🇩🇪 德国 (Germany) 102 - xiaohe
-  - 🇩🇪 德国 (Germany) 103 - xiaohe
-  - 🇩🇪 德国 (Germany) 104 - xiaohe
-  - 🇩🇪 德国 (Germany) 105 - xiaohe
-  - 🇩🇪 德国 (Germany) 106 - xiaohe
-  - 🇩🇪 德国 (Germany) 107 - xiaohe
-  - 🇩🇪 德国 (Germany) 108 - xiaohe
-  - 🇩🇪 德国 (Germany) 109 - xiaohe
-  - 🇩🇪 德国 (Germany) 110 - xiaohe
-  - 🇩🇪 德国 (Germany) 111 - xiaohe
-  - 🇩🇪 德国 (Germany) 112 - xiaohe
-  - 🇩🇪 德国 (Germany) 113 - xiaohe
-  - 🇩🇪 德国 (Germany) 114 - xiaohe
-  - 🇩🇪 德国 (Germany) 115 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1496,25 +1195,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 93 - xiaohe
   - 🇩🇪 德国 (Germany) 94 - xiaohe
   - 🇩🇪 德国 (Germany) 95 - xiaohe
-  - 🇩🇪 德国 (Germany) 96 - xiaohe
-  - 🇩🇪 德国 (Germany) 97 - xiaohe
-  - 🇩🇪 德国 (Germany) 98 - xiaohe
-  - 🇩🇪 德国 (Germany) 99 - xiaohe
-  - 🇩🇪 德国 (Germany) 100 - xiaohe
-  - 🇩🇪 德国 (Germany) 101 - xiaohe
-  - 🇩🇪 德国 (Germany) 102 - xiaohe
-  - 🇩🇪 德国 (Germany) 103 - xiaohe
-  - 🇩🇪 德国 (Germany) 104 - xiaohe
-  - 🇩🇪 德国 (Germany) 105 - xiaohe
-  - 🇩🇪 德国 (Germany) 106 - xiaohe
-  - 🇩🇪 德国 (Germany) 107 - xiaohe
-  - 🇩🇪 德国 (Germany) 108 - xiaohe
-  - 🇩🇪 德国 (Germany) 109 - xiaohe
-  - 🇩🇪 德国 (Germany) 110 - xiaohe
-  - 🇩🇪 德国 (Germany) 111 - xiaohe
-  - 🇩🇪 德国 (Germany) 112 - xiaohe
-  - 🇩🇪 德国 (Germany) 113 - xiaohe
-  - 🇩🇪 德国 (Germany) 114 - xiaohe
-  - 🇩🇪 德国 (Germany) 115 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -27,20 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.8
 - name: 🇿🇦 ZA 03 - xiaohe
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 04 - xiaohe
-  type: ss
-  server: 102.133.163.175
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: dnAWs4XC0mC500Nn
-  udp: true
-- name: 🇿🇦 ZA 05 - xiaohe
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -51,6 +37,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.17
+- name: 🇿🇦 ZA 04 - xiaohe
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 05 - xiaohe
+  type: ss
+  server: 102.133.163.175
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: dnAWs4XC0mC500Nn
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
