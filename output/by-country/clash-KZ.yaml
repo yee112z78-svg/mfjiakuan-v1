@@ -5,20 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - xiaohe
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: ''
 - name: 🇰🇿 KZ 02 - xiaohe
   type: vmess
   server: 89.44.193.52
@@ -37,17 +29,6 @@ proxies:
       Host: ''
 - name: 🇰🇿 KZ 03 - xiaohe
   type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇿 KZ 04 - xiaohe
-  type: vmess
   server: 136.176.125.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57,13 +38,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇿 KZ 05 - xiaohe
-  type: ss
-  server: 136.176.125.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,8 +46,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - xiaohe
   - 🇰🇿 KZ 02 - xiaohe
   - 🇰🇿 KZ 03 - xiaohe
-  - 🇰🇿 KZ 04 - xiaohe
-  - 🇰🇿 KZ 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,7 +54,5 @@ proxy-groups:
   - 🇰🇿 KZ 01 - xiaohe
   - 🇰🇿 KZ 02 - xiaohe
   - 🇰🇿 KZ 03 - xiaohe
-  - 🇰🇿 KZ 04 - xiaohe
-  - 🇰🇿 KZ 05 - xiaohe
 rules:
 - MATCH,PROXIES

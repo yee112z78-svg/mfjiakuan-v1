@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - xiaohe
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
 - name: 🇧🇷 BR 02 - xiaohe
   type: ss
   server: 151.244.213.27
@@ -23,26 +19,29 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 03 - xiaohe
-  type: vmess
-  server: 151.245.115.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.115.8
-- name: 🇧🇷 BR 04 - xiaohe
   type: ss
-  server: 151.244.213.45
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇷 BR 04 - xiaohe
+  type: vless
+  server: 43.174.195.1
+  port: 443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kv.074167.xyz
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
 - name: 🇧🇷 BR 05 - xiaohe
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -56,14 +55,14 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 07 - xiaohe
   type: ss
-  server: 151.244.213.54
+  server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 08 - xiaohe
   type: vmess
-  server: 151.244.213.62
+  server: 103.88.232.55
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -74,18 +73,7 @@ proxies:
   servername: ''
 - name: 🇧🇷 BR 09 - xiaohe
   type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 10 - xiaohe
-  type: vmess
-  server: 151.244.213.53
+  server: 103.14.27.207
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -93,14 +81,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 11 - xiaohe
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -115,8 +96,6 @@ proxy-groups:
   - 🇧🇷 BR 07 - xiaohe
   - 🇧🇷 BR 08 - xiaohe
   - 🇧🇷 BR 09 - xiaohe
-  - 🇧🇷 BR 10 - xiaohe
-  - 🇧🇷 BR 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,7 +110,5 @@ proxy-groups:
   - 🇧🇷 BR 07 - xiaohe
   - 🇧🇷 BR 08 - xiaohe
   - 🇧🇷 BR 09 - xiaohe
-  - 🇧🇷 BR 10 - xiaohe
-  - 🇧🇷 BR 11 - xiaohe
 rules:
 - MATCH,PROXIES
