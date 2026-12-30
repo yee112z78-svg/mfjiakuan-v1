@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - xiaohe
   type: vmess
-  server: 212.60.154.8
+  server: 212.60.154.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇲 TM 02 - xiaohe
   type: vmess
   server: 212.60.154.6
@@ -28,7 +28,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇲 TM 03 - xiaohe
   type: vmess
-  server: 212.60.154.17
+  server: 212.60.154.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
