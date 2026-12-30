@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇬🇷 GR 01 - xiaohe
   type: vmess
-  server: 82.47.179.24
-  port: 11371
+  server: 82.47.179.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: 82.47.179.17
 - name: 🇬🇷 GR 03 - xiaohe
   type: vmess
-  server: 82.47.179.24
-  port: 11371
+  server: 82.47.179.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,19 +39,8 @@ proxies:
   servername: ''
 - name: 🇬🇷 GR 04 - xiaohe
   type: vmess
-  server: 82.47.179.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇷 GR 05 - xiaohe
-  type: vmess
-  server: 82.47.179.17
-  port: 1270
+  server: 82.47.179.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -59,6 +48,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇬🇷 GR 05 - xiaohe
+  type: vmess
+  server: 82.47.179.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select

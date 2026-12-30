@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - xiaohe
+  type: vless
+  server: 38.107.234.57
+  port: 8443
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 3h-kazakhstan1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 38.107.234.57
+- name: 🇰🇿 KZ 02 - xiaohe
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -15,22 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇿 KZ 02 - xiaohe
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
