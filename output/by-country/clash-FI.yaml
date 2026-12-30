@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇮 FI 02 - xiaohe
   type: vless
   server: f-input-1.kryvento.ir
   port: 443
@@ -13,7 +24,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: f-output-1.kryvento.ir
-- name: 🇫🇮 FI 02 - xiaohe
+- name: 🇫🇮 FI 03 - xiaohe
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -22,17 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: s.vnexjet.ir
-- name: 🇫🇮 FI 03 - xiaohe
-  type: vmess
-  server: 107.149.35.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇫🇮 FI 04 - xiaohe
   type: vmess
   server: 107.149.35.6
@@ -45,6 +45,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇮 FI 05 - xiaohe
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇮 FI 06 - xiaohe
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -53,7 +64,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: s.vnexjet.ir
-- name: 🇫🇮 FI 06 - xiaohe
+- name: 🇫🇮 FI 07 - xiaohe
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -71,6 +82,7 @@ proxy-groups:
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
   - 🇫🇮 FI 06 - xiaohe
+  - 🇫🇮 FI 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +94,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - xiaohe
   - 🇫🇮 FI 05 - xiaohe
   - 🇫🇮 FI 06 - xiaohe
+  - 🇫🇮 FI 07 - xiaohe
 rules:
 - MATCH,PROXIES

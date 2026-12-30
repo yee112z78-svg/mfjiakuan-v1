@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 158.173.197.6
 proxy-groups:
 - name: PROXIES
   type: select

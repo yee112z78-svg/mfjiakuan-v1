@@ -16,13 +16,24 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 02 - xiaohe
+  type: vmess
+  server: 164.37.216.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 03 - xiaohe
   type: ss
   server: 164.37.216.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇰🇭 KH 03 - xiaohe
+- name: 🇰🇭 KH 04 - xiaohe
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -32,21 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇭 KH 04 - xiaohe
-  type: vmess
-  server: 164.37.216.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇭 KH 05 - xiaohe
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,7 +68,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 07 - xiaohe
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇭 KH 08 - xiaohe
   type: vmess
   server: 164.37.216.8

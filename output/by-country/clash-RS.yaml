@@ -28,17 +28,6 @@ proxies:
   servername: ''
 - name: 🇷🇸 RS 03 - xiaohe
   type: vmess
-  server: 87.86.210.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.86.210.8
-- name: 🇷🇸 RS 04 - xiaohe
-  type: vmess
   server: 87.86.210.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇸 RS 05 - xiaohe
+- name: 🇷🇸 RS 04 - xiaohe
   type: vmess
   server: 87.86.210.15
   port: 11371
@@ -68,7 +57,6 @@ proxy-groups:
   - 🇷🇸 RS 02 - xiaohe
   - 🇷🇸 RS 03 - xiaohe
   - 🇷🇸 RS 04 - xiaohe
-  - 🇷🇸 RS 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,6 +66,5 @@ proxy-groups:
   - 🇷🇸 RS 02 - xiaohe
   - 🇷🇸 RS 03 - xiaohe
   - 🇷🇸 RS 04 - xiaohe
-  - 🇷🇸 RS 05 - xiaohe
 rules:
 - MATCH,PROXIES
