@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - xiaohe
   type: vmess
-  server: 185.222.203.8
+  server: 185.222.203.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇹 PT 02 - xiaohe
   type: vmess
-  server: 185.222.203.17
+  server: 185.231.233.146
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,6 +35,28 @@ proxies:
   udp: true
 - name: 🇵🇹 PT 04 - xiaohe
   type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 05 - xiaohe
+  type: vmess
+  server: 185.222.203.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 06 - xiaohe
+  type: vmess
   server: 185.222.203.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,28 +66,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇹 PT 05 - xiaohe
-  type: vmess
-  server: 185.222.203.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇹 PT 06 - xiaohe
-  type: vmess
-  server: 185.231.233.146
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
