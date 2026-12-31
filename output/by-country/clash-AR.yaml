@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇦🇷 AR 02 - xiaohe
   type: ss
   server: 89.40.166.9

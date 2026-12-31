@@ -6,111 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - xiaohe
   type: vmess
-  server: 178.83.209.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 02 - xiaohe
-  type: vless
-  server: 31.76.104.19
-  port: 2083
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: onecloudstream.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 31.76.104.19
-- name: 🇨🇭 CH 03 - xiaohe
-  type: vmess
-  server: 178.83.209.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 04 - xiaohe
-  type: vmess
-  server: 178.83.209.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.24
-- name: 🇨🇭 CH 05 - xiaohe
-  type: vmess
-  server: 82.153.233.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 06 - xiaohe
-  type: vmess
-  server: 178.83.209.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 07 - xiaohe
-  type: ss
-  server: 82.153.233.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 08 - xiaohe
-  type: ss
-  server: 178.83.209.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 09 - xiaohe
-  type: vmess
-  server: 178.83.209.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.159
-- name: 🇨🇭 CH 10 - xiaohe
-  type: vmess
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 11 - xiaohe
-  type: vmess
   server: 178.94.213.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -119,108 +14,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 12 - xiaohe
+  servername: 178.94.213.15
+- name: 🇨🇭 CH 02 - xiaohe
   type: ss
-  server: 149.50.214.5
+  server: 82.153.233.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 13 - xiaohe
-  type: vmess
-  server: 82.153.233.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 14 - xiaohe
-  type: ss
-  server: 178.94.213.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 15 - xiaohe
-  type: ss
-  server: 79.127.184.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 16 - xiaohe
-  type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 17 - xiaohe
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 18 - xiaohe
-  type: vmess
-  server: 178.83.209.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 19 - xiaohe
-  type: ss
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 20 - xiaohe
-  type: ss
-  server: 82.153.233.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 21 - xiaohe
-  type: ss
-  server: 178.83.209.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 22 - xiaohe
-  type: vmess
-  server: 178.83.209.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 23 - xiaohe
-  type: ss
-  server: 178.83.209.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 24 - xiaohe
+- name: 🇨🇭 CH 03 - xiaohe
   type: vmess
   server: 178.83.209.132
   port: 11371
@@ -231,14 +33,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 25 - xiaohe
+- name: 🇨🇭 CH 04 - xiaohe
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.69
+- name: 🇨🇭 CH 05 - xiaohe
   type: ss
-  server: 79.127.184.89
+  server: 82.153.233.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 26 - xiaohe
+- name: 🇨🇭 CH 06 - xiaohe
+  type: ss
+  server: 178.83.209.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 07 - xiaohe
+  type: vmess
+  server: 82.153.233.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 08 - xiaohe
+  type: vmess
+  server: 82.153.233.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 09 - xiaohe
   type: vmess
   server: 82.153.233.60
   port: 11371
@@ -249,27 +91,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 27 - xiaohe
+- name: 🇨🇭 CH 10 - xiaohe
   type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.114
-- name: 🇨🇭 CH 28 - xiaohe
-  type: ss
-  server: 178.83.209.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 29 - xiaohe
-  type: vmess
-  server: 178.83.209.159
+  server: 178.83.209.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -278,7 +102,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 30 - xiaohe
+- name: 🇨🇭 CH 11 - xiaohe
   type: vmess
   server: 178.83.209.96
   port: 11371
@@ -289,27 +113,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 31 - xiaohe
-  type: vmess
-  server: 178.94.213.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.94.213.15
-- name: 🇨🇭 CH 32 - xiaohe
+- name: 🇨🇭 CH 12 - xiaohe
   type: ss
-  server: 82.153.233.9
+  server: 149.50.214.5
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 33 - xiaohe
+- name: 🇨🇭 CH 13 - xiaohe
   type: vmess
-  server: 82.153.233.15
+  server: 178.83.209.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -318,10 +131,198 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 34 - xiaohe
+- name: 🇨🇭 CH 14 - xiaohe
+  type: vmess
+  server: 178.83.209.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.78
+- name: 🇨🇭 CH 15 - xiaohe
+  type: vmess
+  server: 178.83.209.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 16 - xiaohe
+  type: ss
+  server: 178.83.209.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 17 - xiaohe
+  type: vmess
+  server: 82.153.233.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 18 - xiaohe
+  type: ss
+  server: 82.153.233.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 19 - xiaohe
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.60
+- name: 🇨🇭 CH 20 - xiaohe
   type: vmess
   server: 82.153.233.33
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 21 - xiaohe
+  type: vmess
+  server: 178.83.209.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 22 - xiaohe
+  type: vmess
+  server: 82.153.233.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 23 - xiaohe
+  type: ss
+  server: 178.94.213.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 24 - xiaohe
+  type: vmess
+  server: 178.83.209.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.6
+- name: 🇨🇭 CH 25 - xiaohe
+  type: vmess
+  server: 178.83.209.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 26 - xiaohe
+  type: vmess
+  server: 178.83.209.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 27 - xiaohe
+  type: ss
+  server: 178.83.209.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 28 - xiaohe
+  type: vmess
+  server: 82.153.233.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 29 - xiaohe
+  type: ss
+  server: 82.153.233.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 30 - xiaohe
+  type: ss
+  server: 178.83.209.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 31 - xiaohe
+  type: ss
+  server: 82.153.233.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 32 - xiaohe
+  type: vmess
+  server: 82.153.233.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 33 - xiaohe
+  type: ss
+  server: 82.153.233.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 34 - xiaohe
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -331,7 +332,7 @@ proxies:
   servername: ''
 - name: 🇨🇭 CH 35 - xiaohe
   type: vmess
-  server: 82.153.233.33
+  server: 178.83.209.123
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -339,33 +340,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇨🇭 CH 36 - xiaohe
-  type: vmess
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 37 - xiaohe
-  type: ss
-  server: 79.127.184.76
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 38 - xiaohe
-  type: ss
-  server: 82.153.233.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 39 - xiaohe
   type: vmess
   server: 178.83.209.24
   port: 11371
@@ -375,7 +351,68 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 178.83.209.24
+- name: 🇨🇭 CH 37 - xiaohe
+  type: vmess
+  server: 82.153.233.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
+- name: 🇨🇭 CH 38 - xiaohe
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 39 - xiaohe
+  type: ss
+  server: 82.153.233.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 40 - xiaohe
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 41 - xiaohe
+  type: ss
+  server: 82.153.233.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 42 - xiaohe
+  type: vmess
+  server: 178.83.209.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 43 - xiaohe
+  type: vmess
+  server: 82.153.233.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.233.33
 proxy-groups:
 - name: PROXIES
   type: select
@@ -420,6 +457,10 @@ proxy-groups:
   - 🇨🇭 CH 37 - xiaohe
   - 🇨🇭 CH 38 - xiaohe
   - 🇨🇭 CH 39 - xiaohe
+  - 🇨🇭 CH 40 - xiaohe
+  - 🇨🇭 CH 41 - xiaohe
+  - 🇨🇭 CH 42 - xiaohe
+  - 🇨🇭 CH 43 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -464,5 +505,9 @@ proxy-groups:
   - 🇨🇭 CH 37 - xiaohe
   - 🇨🇭 CH 38 - xiaohe
   - 🇨🇭 CH 39 - xiaohe
+  - 🇨🇭 CH 40 - xiaohe
+  - 🇨🇭 CH 41 - xiaohe
+  - 🇨🇭 CH 42 - xiaohe
+  - 🇨🇭 CH 43 - xiaohe
 rules:
 - MATCH,PROXIES
