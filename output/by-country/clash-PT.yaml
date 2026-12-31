@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - xiaohe
-  type: ss
-  server: 185.222.203.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 185.231.233.146
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇵🇹 PT 02 - xiaohe
   type: vmess
   server: 185.222.203.17
@@ -21,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 185.222.203.17
 - name: 🇵🇹 PT 03 - xiaohe
   type: ss
   server: 185.231.233.146
@@ -30,39 +34,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇹 PT 04 - xiaohe
-  type: vmess
-  server: 185.222.203.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 185.222.203.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇹 PT 05 - xiaohe
-  type: vmess
-  server: 185.231.233.146
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 06 - xiaohe
-  type: vmess
-  server: 185.222.203.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 07 - xiaohe
   type: vmess
   server: 185.222.203.17
   port: 1270
@@ -72,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.222.203.17
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +61,6 @@ proxy-groups:
   - 🇵🇹 PT 03 - xiaohe
   - 🇵🇹 PT 04 - xiaohe
   - 🇵🇹 PT 05 - xiaohe
-  - 🇵🇹 PT 06 - xiaohe
-  - 🇵🇹 PT 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,7 +71,5 @@ proxy-groups:
   - 🇵🇹 PT 03 - xiaohe
   - 🇵🇹 PT 04 - xiaohe
   - 🇵🇹 PT 05 - xiaohe
-  - 🇵🇹 PT 06 - xiaohe
-  - 🇵🇹 PT 07 - xiaohe
 rules:
 - MATCH,PROXIES
