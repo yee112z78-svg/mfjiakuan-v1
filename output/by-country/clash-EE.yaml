@@ -23,6 +23,20 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇪🇪 EE 03 - xiaohe
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: 🇪🇪 EE 04 - xiaohe
   type: vmess
   server: 158.173.197.8
   port: 1270
@@ -41,6 +55,7 @@ proxy-groups:
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
   - 🇪🇪 EE 03 - xiaohe
+  - 🇪🇪 EE 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +64,6 @@ proxy-groups:
   - 🇪🇪 EE 01 - xiaohe
   - 🇪🇪 EE 02 - xiaohe
   - 🇪🇪 EE 03 - xiaohe
+  - 🇪🇪 EE 04 - xiaohe
 rules:
 - MATCH,PROXIES
