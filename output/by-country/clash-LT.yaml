@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - xiaohe
   type: vmess
-  server: 87.86.208.8
-  port: 1270
+  server: 87.86.208.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇱🇹 LT 02 - xiaohe
   type: vmess
-  server: 87.86.208.17
+  server: 87.86.208.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇱🇹 LT 03 - xiaohe
   type: vmess
-  server: 87.86.208.6
-  port: 11371
+  server: 87.86.208.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
