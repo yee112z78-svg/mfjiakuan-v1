@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - xiaohe
   type: vmess
-  server: 82.152.192.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 02 - xiaohe
-  type: vmess
   server: 82.152.192.92
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,9 +15,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 02 - xiaohe
+  type: vmess
+  server: 82.152.192.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇪 BE 03 - xiaohe
   type: vmess
-  server: 82.152.192.249
+  server: 82.152.192.151
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 04 - xiaohe
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 05 - xiaohe
+  type: vmess
+  server: 82.152.192.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,7 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 04 - xiaohe
+- name: 🇧🇪 BE 06 - xiaohe
   type: vmess
   server: 82.152.192.177
   port: 1270
@@ -47,48 +69,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.177
-- name: 🇧🇪 BE 05 - xiaohe
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 06 - xiaohe
-  type: vmess
-  server: 82.152.192.167
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 07 - xiaohe
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.207
-- name: 🇧🇪 BE 08 - xiaohe
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 09 - xiaohe
+- name: 🇧🇪 BE 07 - xiaohe
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -99,9 +81,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 10 - xiaohe
+- name: 🇧🇪 BE 08 - xiaohe
+  type: ss
+  server: 82.152.192.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 09 - xiaohe
   type: vmess
-  server: 82.152.192.31
+  server: 188.191.111.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -109,7 +98,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: 🇧🇪 BE 10 - xiaohe
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇪 BE 11 - xiaohe
   type: vmess
   server: 82.152.192.43
@@ -123,8 +123,19 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 12 - xiaohe
   type: vmess
-  server: 82.152.192.153
+  server: 82.152.192.201
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.201
+- name: 🇧🇪 BE 13 - xiaohe
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -132,17 +143,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 13 - xiaohe
-  type: vmess
-  server: 188.191.111.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
 - name: 🇧🇪 BE 14 - xiaohe
   type: vmess
   server: 82.152.192.66
@@ -156,96 +156,16 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 15 - xiaohe
   type: vmess
-  server: 82.152.192.201
-  port: 1270
+  server: 188.191.111.26
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.201
+  servername: None
 - name: 🇧🇪 BE 16 - xiaohe
-  type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 17 - xiaohe
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 18 - xiaohe
-  type: vmess
-  server: 82.152.192.191
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 19 - xiaohe
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 20 - xiaohe
-  type: vmess
-  server: 82.152.192.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 21 - xiaohe
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 22 - xiaohe
-  type: vmess
-  server: 82.152.192.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 23 - xiaohe
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 24 - xiaohe
   type: vmess
   server: 82.152.192.177
   port: 1270
@@ -255,41 +175,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 17 - xiaohe
+  type: vmess
+  server: 82.152.192.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 25 - xiaohe
-  type: vmess
-  server: 82.152.192.52
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 26 - xiaohe
-  type: vmess
-  server: 82.152.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 27 - xiaohe
-  type: vmess
-  server: 188.191.111.48
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 28 - xiaohe
+- name: 🇧🇪 BE 18 - xiaohe
   type: vmess
   server: 82.152.192.50
   port: 11371
@@ -300,29 +198,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 29 - xiaohe
-  type: vmess
-  server: 82.152.192.108
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 30 - xiaohe
-  type: vmess
-  server: 188.191.111.16
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 31 - xiaohe
+- name: 🇧🇪 BE 19 - xiaohe
   type: vmess
   server: 82.152.192.94
   port: 1270
@@ -333,42 +209,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 32 - xiaohe
+- name: 🇧🇪 BE 20 - xiaohe
   type: vmess
-  server: 188.191.111.6
-  port: 11371
+  server: 82.152.192.38
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 33 - xiaohe
+  servername: ''
+- name: 🇧🇪 BE 21 - xiaohe
   type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 34 - xiaohe
-  type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 35 - xiaohe
-  type: vmess
-  server: 82.152.192.64
+  server: 188.191.111.16
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -377,7 +231,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 36 - xiaohe
+- name: 🇧🇪 BE 22 - xiaohe
   type: vmess
   server: 82.152.192.183
   port: 11371
@@ -388,9 +242,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 37 - xiaohe
+- name: 🇧🇪 BE 23 - xiaohe
   type: vmess
-  server: 188.191.111.8
+  server: 82.152.192.191
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 24 - xiaohe
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.207
+- name: 🇧🇪 BE 25 - xiaohe
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 26 - xiaohe
+  type: vmess
+  server: 82.152.192.79
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -399,6 +282,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇪 BE 27 - xiaohe
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 28 - xiaohe
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -432,15 +333,6 @@ proxy-groups:
   - 🇧🇪 BE 26 - xiaohe
   - 🇧🇪 BE 27 - xiaohe
   - 🇧🇪 BE 28 - xiaohe
-  - 🇧🇪 BE 29 - xiaohe
-  - 🇧🇪 BE 30 - xiaohe
-  - 🇧🇪 BE 31 - xiaohe
-  - 🇧🇪 BE 32 - xiaohe
-  - 🇧🇪 BE 33 - xiaohe
-  - 🇧🇪 BE 34 - xiaohe
-  - 🇧🇪 BE 35 - xiaohe
-  - 🇧🇪 BE 36 - xiaohe
-  - 🇧🇪 BE 37 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -474,14 +366,5 @@ proxy-groups:
   - 🇧🇪 BE 26 - xiaohe
   - 🇧🇪 BE 27 - xiaohe
   - 🇧🇪 BE 28 - xiaohe
-  - 🇧🇪 BE 29 - xiaohe
-  - 🇧🇪 BE 30 - xiaohe
-  - 🇧🇪 BE 31 - xiaohe
-  - 🇧🇪 BE 32 - xiaohe
-  - 🇧🇪 BE 33 - xiaohe
-  - 🇧🇪 BE 34 - xiaohe
-  - 🇧🇪 BE 35 - xiaohe
-  - 🇧🇪 BE 36 - xiaohe
-  - 🇧🇪 BE 37 - xiaohe
 rules:
 - MATCH,PROXIES

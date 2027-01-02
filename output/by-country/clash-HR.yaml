@@ -17,28 +17,6 @@ proxies:
   servername: ''
 - name: 🇭🇷 HR 02 - xiaohe
   type: vmess
-  server: 82.47.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 03 - xiaohe
-  type: vmess
-  server: 82.47.142.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇭🇷 HR 04 - xiaohe
-  type: vmess
   server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇭🇷 HR 01 - xiaohe
   - 🇭🇷 HR 02 - xiaohe
-  - 🇭🇷 HR 03 - xiaohe
-  - 🇭🇷 HR 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇭🇷 HR 01 - xiaohe
   - 🇭🇷 HR 02 - xiaohe
-  - 🇭🇷 HR 03 - xiaohe
-  - 🇭🇷 HR 04 - xiaohe
 rules:
 - MATCH,PROXIES

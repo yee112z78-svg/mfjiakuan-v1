@@ -17,28 +17,6 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 02 - xiaohe
   type: vmess
-  server: 82.40.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 03 - xiaohe
-  type: vmess
-  server: 84.75.165.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 04 - xiaohe
-  type: vmess
   server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,10 +26,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 05 - xiaohe
+- name: 🇳🇴 NO 03 - xiaohe
   type: vmess
-  server: 82.40.51.17
-  port: 1270
+  server: 82.40.51.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -59,9 +37,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇴 NO 06 - xiaohe
+- name: 🇳🇴 NO 04 - xiaohe
   type: vmess
-  server: 84.75.165.17
+  server: 217.79.117.20
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,8 +57,6 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaohe
   - 🇳🇴 NO 03 - xiaohe
   - 🇳🇴 NO 04 - xiaohe
-  - 🇳🇴 NO 05 - xiaohe
-  - 🇳🇴 NO 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -90,7 +66,5 @@ proxy-groups:
   - 🇳🇴 NO 02 - xiaohe
   - 🇳🇴 NO 03 - xiaohe
   - 🇳🇴 NO 04 - xiaohe
-  - 🇳🇴 NO 05 - xiaohe
-  - 🇳🇴 NO 06 - xiaohe
 rules:
 - MATCH,PROXIES
